@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-05T06:13:10.079Z",
+  "items": [
+    {
+      "id": "2b0f66cff55a3ecf",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Remembering Oscar-winning actor Michael Caine",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+      "publishedAt": "2026-12-04T15:33:28.000Z",
+      "sentences": [
+        {
+          "en": "Remembering Oscar-winning actor Michael Caine.",
+          "zh": "缅怀奥斯卡获奖演员迈克尔·凯恩。"
+        },
+        {
+          "en": "Caine, who died on Dec.",
+          "zh": "凯恩于12月去世，"
+        },
+        {
+          "en": "1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films.",
+          "zh": "1，在其职业生涯中出演了100多部电影，包括《艾菲正传》、《伊普克雷斯档案》和《蝙蝠侠：黑暗骑士》系列电影。"
+        },
+        {
+          "en": "Originally broadcast in 1992 and 2010.",
+          "zh": "最初于1992年和2010年播出。"
+        }
+      ]
+    },
+    {
+      "id": "a96dc7cd6ecaeb80",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T14:59:42.000Z",
+      "sentences": [
+        {
+          "en": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision.",
+          "zh": "在美联储利率决议之前，11月份美国就业岗位意外减少6,000个。"
+        },
+        {
+          "en": "Economists had expected the economy to add 90,000 in the month.",
+          "zh": "经济学家此前预计该月经济将增加9万个就业岗位。"
+        }
+      ]
+    },
+    {
+      "id": "884aa0fc0e07d291",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T14:55:25.000Z",
+      "sentences": [
+        {
+          "en": "Botswana Star diamond set for world tour before it is cut up and auctioned.",
+          "zh": "博茨瓦纳之星钻石将在切割和拍卖之前进行世界巡展。"
+        },
+        {
+          "en": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
+          "zh": "这颗1098克拉的钻石形成于地下100多英里深处，是世界上最大的钻石之一。"
+        }
+      ]
+    },
+    {
+      "id": "5edfae8738ebfa0f",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T14:52:51.000Z",
+      "sentences": [
+        {
+          "en": "Two people and dog rescued from fast moving floodwaters in Arizona.",
+          "zh": "亚利桑那州有两人和一条狗从湍急的洪水中获救。"
+        },
+        {
+          "en": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+          "zh": "视频显示，消防员将梯子伸到湍急的洪水上方，车内人员通过天窗逃生。"
+        }
+      ]
+    },
+    {
+      "id": "883bc8043adc2387",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+      "publishedAt": "2026-12-04T14:46:45.000Z",
+      "sentences": [
+        {
+          "en": "Riots linked to Papua independence movement in Indonesia kill at least 64.",
+          "zh": "与印度尼西亚巴布亚独立运动有关的骚乱造成至少64人死亡。"
+        },
+        {
+          "en": "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said.",
+          "zh": "警方称，在巴布亚宣布独立周年纪念日后爆发的暴力事件中，有69人受伤。警方表示，与印度尼西亚最东部巴布亚地区独立诉求相关的两天骚乱造成64人死亡，多个城市的数千人流离失所。"
+        },
+        {
+          "en": "Violence erupted in Papua and elsewhere in the country on Tuesday and Wednesday after an attack on a university residence for Papuan students in Kendari, on Sulawesi island, that left one student dead and several injured.",
+          "zh": "周二和周三，在苏拉威西岛肯达里市一所巴布亚学生宿舍遭到袭击，造成一名学生死亡，数人受伤后，巴布亚和该国其他地区爆发了暴力事件。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "5de4180d8806f384",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "publishedAt": "2026-12-04T14:25:02.000Z",
+      "sentences": [
+        {
+          "en": "East Potomac's future is unclear.",
+          "zh": "东波托马克公园的未来尚不明朗。"
+        },
+        {
+          "en": "Golfers keep showing up, with tees and trash bags.",
+          "zh": "高尔夫球手们拿着球座和垃圾袋不断出现。"
+        },
+        {
+          "en": "East Potomac Park in D.C.",
+          "zh": "华盛顿特区的东波托马克公园"
+        },
+        {
+          "en": "is open under a judge's order, but without a golf course operator.",
+          "zh": "根据法官的命令开放，但没有高尔夫球场运营商。"
+        },
+        {
+          "en": "Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+          "zh": "居民们纷纷加入进来，捡拾垃圾，并采取其他措施来拯救他们心爱的公园。"
+        },
+        {
+          "en": "(Image credit: Carolyn Van Houten for NPR)",
+          "zh": "（图片来源：Carolyn Van Houten，为NPR拍摄）"
+        }
+      ]
+    },
+    {
+      "id": "e0d9110ab9e5458e",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T14:19:25.000Z",
+      "sentences": [
+        {
+          "en": "What we know about deadly accident at Russian nuclear centre.",
+          "zh": "我们对俄罗斯核中心发生的致命事故所知的信息。"
+        },
+        {
+          "en": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+          "zh": "当地应急部门官员表示，俄罗斯中部城镇萨罗夫的一家核研究设施发生事故，造成五人死亡。"
+        }
+      ]
+    },
+    {
+      "id": "02b035ffe16f6589",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+      "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+      "publishedAt": "2026-12-04T14:14:50.000Z",
+      "sentences": [
+        {
+          "en": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown.",
+          "zh": "委内瑞拉反对派人物埃德蒙多·冈萨雷斯在逃离马杜罗的镇压后，结束流亡返回委内瑞拉。"
+        },
+        {
+          "en": "The recognised winner of Venezuela's last presidential election fled the country two years ago to avoid arrest Edmundo González, the man widely believed to have beaten Nicolás Maduro in Venezuela’s stolen 2024 presidential election, has returned to the South American country after more than two years exiled in Spain.",
+          "zh": "委内瑞拉上一次总统选举的公认获胜者两年前逃离该国以躲避逮捕。埃德蒙多·冈萨雷斯被普遍认为在委内瑞拉2024年被操纵的总统选举中击败了尼古拉斯·马杜罗，在西班牙流亡两年多后，他已返回这个南美国家。"
+        },
+        {
+          "en": "The 77-year-old former diplomat fled to Europe in September that year as Maduro launched a draconian crackdown to quell street protests demanding he accept defeat and step down.",
+          "zh": "当年 9 月，马杜罗采取严厉镇压措施，以平息要求他承认败选并下台的街头抗议活动，这位 77 岁的前外交官逃往欧洲。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "70ced0257285185d",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+      "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+      "publishedAt": "2026-12-04T14:00:55.000Z",
+      "sentences": [
+        {
+          "en": "‘We see you, we feel you’: Barbados honours enslaved men, women and children.",
+          "zh": "“我们看到你们，我们感受到你们”：巴巴多斯缅怀被奴役的男女和儿童。"
+        },
+        {
+          "en": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’ Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten.",
+          "zh": "蕾哈娜与加纳总统出席牛顿祖先纪念馆的开幕仪式，总理称之为该国“自我疗愈”进程的一部分。在巴巴多斯牛顿纪念墓地漫步时，这里的气氛与加勒比葬礼的氛围相似：为逝者哀悼，为生者庆祝，并决心不让先人被遗忘。"
+        },
+        {
+          "en": "But this was no ordinary funeral.",
+          "zh": "但这可不是一场普通的葬礼。"
+        },
+        {
+          "en": "Prime ministers from across the region, Ghana’s president, John Dramani Mahama, and the Barbados national hero Rihanna had gathered for the opening of the 60-hectare (147-acre) ancestral memorial .",
+          "zh": "来自该地区的各位总理、加纳总统约翰·德拉马尼·马哈马（John Dramani Mahama）以及巴巴多斯民族英雄蕾哈娜（Rihanna）齐聚一堂，共同出席占地60公顷（147英亩）的祖先纪念馆的开幕仪式。"
+        },
+        {
+          "en": "The identities of the enslaved African men, women and children buried there had been lost, but centuries after their deaths they were finally being recognised and honoured.",
+          "zh": "埋葬于此的非洲男女老少奴隶的身份早已无从考证，但他们在去世数百年后终于得到了认可和缅怀。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "19f8bac901b97d2c",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+      "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+      "publishedAt": "2026-12-04T13:55:17.000Z",
+      "sentences": [
+        {
+          "en": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’.",
+          "zh": "“我们历史上的黑暗一章”：法国归还了曾被关在“人类动物园”中的六名原住民的遗骸。"
+        },
+        {
+          "en": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”.",
+          "zh": "马克龙总统称归还19世纪巴黎游乐园展出的四名男子和两名妇女的遗骸是一项“正视历史的举措”。法国归还了六名土著人士的遗骸，他们于19世纪在巴黎的“人类动物园”展出时死亡。埃马纽埃尔·马克龙将此举描述为“正视法国历史上的黑暗篇章”。"
+        },
+        {
+          "en": "After 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’s Musée de l’Homme.",
+          "zh": "在法国存放了134年后，这四名男子和两名妇女的遗骸在巴黎人类博物馆（Musée de l’Homme）举行的仪式上移交。"
+        },
+        {
+          "en": "The president described the handover as an “act of truth” aimed at recognising the “crimes that were committed”.",
+          "zh": "总统将移交称为“真相之举”，旨在承认“所犯下的罪行”。"
+        },
+        {
+          "en": "Agence France-Presse and Associated Press contributed reporting Continue reading..",
+          "zh": "法新社和美联社为本文提供了报道。继续阅读……"
+        }
+      ]
+    },
+    {
+      "id": "270f2503c36147f2",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Wall Street to launch all-night share trading",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-04T13:26:00.000Z",
+      "sentences": [
+        {
+          "en": "Wall Street to launch all-night share trading.",
+          "zh": "华尔街将推出全夜股票交易。"
+        },
+        {
+          "en": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+          "zh": "包括以科技股为主的纳斯达克在内的五家美国证券交易所将于本周日开启24小时交易。"
+        }
+      ]
+    },
+    {
+      "id": "ca515f39fa0205db",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Born amid the floods of Gaza: UN calls for removal of aid barriers.",
+          "zh": "在加沙的洪水灾害中出生：联合国呼吁消除援助障碍。"
+        },
+        {
+          "en": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+          "zh": "在饱受战争蹂躏的加沙市以西的一个流离失所巴勒斯坦人营地里，努尔·哈利法（Nour Khalifa）抱着她刚出生一天的婴儿，周围是淹没她和孩子们所住帐篷的雨水。"
+        }
+      ]
+    },
+    {
+      "id": "81617337ca6c3a22",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168931",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Libyan rights defender and four other ‘extraordinary individuals’ receive Nansen Refugee Award.",
+          "zh": "利比亚人权维护者和其他四名“杰出人士”荣获南森难民奖。"
+        },
+        {
+          "en": "A Libyan human rights defender who has spent more than a decade advocating for refugees and asylum seekers and a doctor providing lifesaving care on the Thailand-Myanmar border are among the winners of the 2026 UN refugee agency Nansen Refugee Award, announced on Friday in Geneva.",
+          "zh": "周五，联合国难民署在日内瓦宣布了2026年南森难民奖的获奖者，其中就包括一位十余年来一直致力于为难民和寻求庇护者发声的利比亚人权捍卫者，以及一位在泰国与缅甸边境提供救生护理的医生。"
+        }
+      ]
+    },
+    {
+      "id": "1083577382880c1f",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis.",
+          "zh": "索马里：随着厄尔尼诺现象引发的洪灾加剧健康危机，疑似霍乱病例激增。"
+        },
+        {
+          "en": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+          "zh": "世界卫生组织（WHO）周五警告称，在索马里，急性水样腹泻和疑似霍乱病例在三周内激增了60%以上。"
+        }
+      ]
+    },
+    {
+      "id": "d5b46fb6c7b531a7",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Gaza: Suspected meningitis cases quadruple",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Gaza: Suspected meningitis cases quadruple.",
+          "zh": "加沙：疑似脑膜炎病例增加四倍。"
+        },
+        {
+          "en": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures plummet.",
+          "zh": "世界卫生组织（WHO）周五表示，自10月中旬以来，饱受战争蹂躏的加沙地带已报告570多例疑似脑膜炎病例，突显出随着气温骤降，人道主义局势正在恶化。"
+        }
+      ]
+    },
+    {
+      "id": "6b7359659511376c",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "publishedAt": "2026-12-04T07:00:39.000Z",
+      "sentences": [
+        {
+          "en": "Arrest of wildlife reserve head sparks debate over conservation in Kenya.",
+          "zh": "野生动物保护区负责人被捕引发肯尼亚关于保护问题的争论。"
+        },
+        {
+          "en": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.",
+          "zh": "贾斯汀·希思（Justin Heath）的拘留正值对奥尔佩杰塔（Ol Pejeta）进行审计之际，今年该知名保护区有17头黑犀牛死亡。肯尼亚最著名的野生动物保护区之一已确认其首席执行官因涉嫌被发现非法枪支和野生动物猎物而被捕。"
+        },
+        {
+          "en": "Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to the wildlife authorities .",
+          "zh": "据称，在搜查中发现了未登记的枪支和弹药，以及两根象牙和一张晒干的狮皮，调查人员称这些物品未向野生动物主管部门申报。因此，贾斯汀·希思因涉嫌持有濒危物种的野生动物猎物以及未登记的武器而被拘留。"
+        },
+        {
+          "en": "He has not been charged to date and has made no comment on his arrest.",
+          "zh": "迄今为止，他尚未被起诉，也未就其被捕发表任何评论。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "6bf89ebfec0b45a9",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+      "publishedAt": "2026-12-04T05:24:48.000Z",
+      "sentences": [
+        {
+          "en": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder.",
+          "zh": "香港法院裁定前夫和岳父母对网红Abby Choi的谋杀罪名成立。"
+        },
+        {
+          "en": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city.",
+          "zh": "该判决是在该市发现其肢解尸体部分近四年后作出的。香港陪审团裁定，香港网红兼社交名媛Abby Choi的前夫及其前公婆犯有谋杀罪，此前近四年，在其家中发现其肢解尸体部分，震惊了全城。"
+        },
+        {
+          "en": "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023.",
+          "zh": "蔡天凤的前夫邝伟业、其父亲邝球和其兄弟邝港智于2023年2月被控谋杀蔡天凤。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "401c398d0e96b00b",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "publishedAt": "2026-12-04T05:24:32.000Z",
+      "sentences": [
+        {
+          "en": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects.",
+          "zh": "随着众议院通过一项旨在加快基础设施项目审批的法案，卡尼放弃了加拿大的2030年减排目标。"
+        },
+        {
+          "en": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations.",
+          "zh": "总理表示，围绕此前气候计划的确定性现已“不复存在”，他概述了一项优先考虑投资而非监管的战略。马克·卡尼（Mark Carney）表示，加拿大将无法实现其2030年排放目标，他公布了一项气候计划，该计划将基础设施投资和激励措施置于监管之上。"
+        },
+        {
+          "en": "The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”.",
+          "zh": "该总理周四表示，前任贾斯汀·特鲁多（Justin Trudeau）于2015年上任后推出的上一份气候计划“用意良好，且非常适合当时的时代”。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "75899c338b382718",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T22:59:13.000Z",
+      "sentences": [
+        {
+          "en": "The Taliban didn't ban the use of women's names - but it's complicated.",
+          "zh": "塔利班并没有禁止使用女性名字，但情况很复杂。"
+        },
+        {
+          "en": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
+          "zh": "最近，一条关于北方某省医院禁止使用女性名字的传言在网上疯传。"
+        }
+      ]
+    },
+    {
+      "id": "fccba60f291b772e",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T22:57:43.000Z",
+      "sentences": [
+        {
+          "en": "What we learned from Jensen Huang's tense Senate hearing.",
+          "zh": "我们从黄仁勋紧张的参议院听证会上学到了什么。"
+        },
+        {
+          "en": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+          "zh": "在听证会上，参议员们就有关向中国走私芯片的报道、他的婚外情以及他在公司的复职问题向英伟达老板施压。"
+        }
+      ]
+    },
+    {
+      "id": "57452890ed81bae2",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+      "url": "https://blog.google/products-and-platforms/devices/googlebook/december-2026-update/",
+      "publishedAt": "2026-12-03T18:30:00.000Z",
+      "sentences": [
+        {
+          "en": "Googlebook’s December update makes organizing, multitasking, and gaming easier.",
+          "zh": "Googlebook 的 12 月更新让整理、多任务处理和游戏变得更加轻松。"
+        },
+        {
+          "en": "Googlebook's December update boosts multitasking with smoother virtual desks, pinned sidebar folders, and Game Controls.",
+          "zh": "Googlebook 的 12 月更新通过更流畅的虚拟桌面、置顶的侧边栏文件夹和游戏控制功能，提升了多任务处理能力。"
+        },
+        {
+          "en": "See what's new.",
+          "zh": "查看最新信息"
+        }
+      ]
+    },
+    {
+      "id": "75e5dd0c4a7c72c1",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Introducing mid-conversation instructions in the Gemini API.",
+          "zh": "在 Gemini API 中引入“对话中”指令。"
+        },
+        {
+          "en": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+          "zh": "在对话过程中更新系统指令和工具，同时保留您的提示缓存。"
+        }
+      ]
+    },
+    {
+      "id": "b6f5b4ce5edccfb2",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Try Pillowfort, an experimental game creation tool built with game creators.",
+          "zh": "试试Pillowfort，一款与游戏创作者共同打造的实验性游戏创作工具。"
+        },
+        {
+          "en": "Pillowfort is an experimental canvas from Google Labs for building, iterating on and exporting playable 2D and 3D games.",
+          "zh": "Pillowfort 是 Google Labs 的一个实验性画布，用于构建、迭代和导出可玩性 2D 和 3D 游戏。"
+        }
+      ]
+    },
+    {
+      "id": "cfca6cb6de9dac77",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-03T17:17:29.000Z",
+      "sentences": [
+        {
+          "en": "Watch: Key moments from Jensen Huang’s first public US Senate hearing.",
+          "zh": "观看：黄仁勋首次出席美国参议院公开听证会的关键时刻。"
+        },
+        {
+          "en": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+          "zh": "Nvidia的首席执行官因有关该公司芯片被转运至中国的报道以及他所了解的疑似中国间谍Alice Huang的情况而受到追问。"
+        }
+      ]
+    },
+    {
+      "id": "386eb6589a3d7ec6",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Introducing MedGemma 2: our most advanced open model for healthcare.",
+          "zh": "隆重推出 MedGemma 2：我们最先进的医疗保健开放模型。"
+        },
+        {
+          "en": "Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
+          "zh": "开发人员可以使用我们最先进的医疗保健AI开放模型MedGemma 2，为服务器或离线设备构建临床工具。"
+        }
+      ]
+    },
+    {
+      "id": "d6b6a32a1b442e60",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "The latest AI news we announced in November 2026.",
+          "zh": "我们在2026年11月发布的最新的AI新闻。"
+        },
+        {
+          "en": "Here are Google’s latest AI updates from November 2026",
+          "zh": "以下是 Google 2026 年 11 月的最新人工智能动态"
+        }
+      ]
+    },
+    {
+      "id": "57159d273d102035",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+      "publishedAt": "2026-12-03T16:13:15.000Z",
+      "sentences": [
+        {
+          "en": "Detention of Nigerian journalists under cyberstalking law prompts outrage.",
+          "zh": "尼日利亚记者因网络跟踪骚扰法被拘留，引发众怒。"
+        },
+        {
+          "en": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January.",
+          "zh": "丹尼尔·奥朱克武和菲萨约·索永博曾调查政府涉嫌腐败的问题，在尼日利亚大选前夕被还押候审。这两名尼日利亚记者曾报道政府涉嫌腐败的问题，如今却因一项有争议的网络跟踪骚扰法而被拘留，这在1月举行的关键大选前夕引发了众怒。"
+        },
+        {
+          "en": "Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation.",
+          "zh": "本周，调查新闻基金会（FIJ）的记者丹尼尔·奥朱克武（Daniel Ojukwu）及其总编辑菲萨约·索永博（Fisayo Soyombo）因涉嫌网络跟踪和诽谤而被羁押。"
+        },
+        {
+          "en": "Both men pleaded not guilty.",
+          "zh": "两人均表示不认罪。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
