@@ -1,0 +1,857 @@
+{
+  "date": "2026-12-09",
+  "collectedAt": "2026-12-10T13:10:55.511Z",
+  "items": [
+    {
+      "id": "65896e5cac3a46d5",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T15:45:58.000Z",
+      "sentences": [
+        {
+          "en": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state.",
+          "zh": "随着极右翼的德国另类选择党（AfD）在东部州掌权，德国的默茨（Merz）受到严厉批评。"
+        },
+        {
+          "en": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+          "zh": "在德国另类选择党（AfD）赢得选举、取得萨克森-安哈尔特州控制权后，反对派指责默茨未能发挥领导作用。"
+        }
+      ]
+    },
+    {
+      "id": "3e0755fc39deac5b",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Bringing the Gemini agent to businesses everywhere",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "publishedAt": "2026-12-09T14:30:00.000Z",
+      "sentences": [
+        {
+          "en": "Bringing the Gemini agent to businesses everywhere.",
+          "zh": "将 Gemini 智能助手带到世界各地的企业。"
+        },
+        {
+          "en": "The Gemini agent can answer questions, do knowledge work, and generate code from a single prompt box.",
+          "zh": "Gemini 智能体可以回答问题、进行知识工作，并从单个提示框生成代码。"
+        }
+      ]
+    },
+    {
+      "id": "a753af5c5c67479d",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T14:14:29.000Z",
+      "sentences": [
+        {
+          "en": "Flights cancelled across Japan after outage hits travel software firm Amadeus.",
+          "zh": "旅游软件公司Amadeus遭遇宕机，导致日本各地航班被取消。"
+        },
+        {
+          "en": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+          "zh": "日本机场约有1.4万名旅客受到与该航空服务提供商相关的服务中断影响。"
+        }
+      ]
+    },
+    {
+      "id": "a17d48707c4f266d",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Why Cloudflare supports Freedom House's Freedom on the Net.",
+          "zh": "Cloudflare 为何支持自由之家 (Freedom House) 的“网络自由” (Freedom on the Net) 报告。"
+        },
+        {
+          "en": "Today, Cloudflare is announcing a new strategic partnership with Freedom House , the oldest American organization devoted to supporting and defending democracy around the world.",
+          "zh": "今天，Cloudflare 宣布与自由之家（Freedom House）建立新的战略合作伙伴关系。自由之家是美国历史最悠久的组织，致力于在全球范围内支持和捍卫民主。"
+        },
+        {
+          "en": "Beginning in 2027, as part of a multi-year agreement, Cloudflare will serve as lead sponsor of Freedom House&#x27;s Freedom on the Net , an annual assessment of human rights online, backed by a global network of researchers, legal experts, and advocates that together serve as a cornerstone of Internet freedom.",
+          "zh": "根据一项多年期协议，从 2027 年起，Cloudflare 将成为自由之家“网络自由”报告的主要赞助商。该报告由全球研究人员、法律专家和倡导者组成的网络提供支持，是互联网自由的基石，旨在对在线人权状况进行年度评估。"
+        },
+        {
+          "en": "The partnership is a first for both organizations.",
+          "zh": "这是两家机构的首次合作。"
+        },
+        {
+          "en": "Since launching in 2009, Freedom on the Net has never had a lead sponsor from the private sector.",
+          "zh": "自2009年推出以来，《网路自由》从未有过来自私营部门的主要赞助方。"
+        },
+        {
+          "en": "For Cloudflare, while we have long provided free cybersecurity services to journalists and human rights defenders , and to protect democratic elections , we have never made this kind of commitment to a nonprofit organization.",
+          "zh": "对于 Cloudflare 而言，虽然我们长期以来一直为记者和人权捍卫者提供免费的网络安全服务，并为保护民主选举提供服务，但我们从未对非营利组织做出过此类承诺。"
+        },
+        {
+          "en": "We see this as a genuine strategic partnership.",
+          "zh": "我们视之为真正的战略合作伙伴关系。"
+        },
+        {
+          "en": "Because of the reach of Cloudflare&#x27;s global network, we see much of what is happening technically on the Internet, including shutdowns, anomalies, and cyberattacks, information that is publicly available through Cloudflare Radar .",
+          "zh": "由于 Cloudflare 的全球网络覆盖范围广泛，我们能够看到互联网上发生的许多技术事件，包括停机、异常和网络攻击，这些信息可通过 Cloudflare Radar 公开获取。"
+        },
+        {
+          "en": "Freedom House provides essential context behind that data, offering deep legal, policy, and human rights expertise that explains not just what is happening, but why.",
+          "zh": "自由之家提供了这些数据背后的重要背景信息，提供深入的法律、政策和人权专业知识，不仅解释了正在发生的事情，还解释了其原因。"
+        },
+        {
+          "en": "This partnership also comes at a critical time.",
+          "zh": "此次合作也正值关键时刻。"
+        },
+        {
+          "en": "Freedom on the Net 2026: Seismic Shifts on the Global Internet found that Internet freedom declined for the 16th consecutive year.",
+          "zh": "《2026年网络自由报告：全球互联网的剧变》发现，互联网自由已连续16年下降。"
+        },
+        {
+          "en": "In addition, last year, Freedom House lost a significant portion of its funding, which has forced cuts to a number of programs.",
+          "zh": "此外，去年自由之家失去了很大一部分资金，迫使该组织削减了多项计划。"
+        }
+      ]
+    },
+    {
+      "id": "fa7e40b3a32c5d9a",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Bringing consent-aware real user monitoring to Cloudflare Zaraz.",
+          "zh": "将尊重用户同意的真实用户监控功能引入 Cloudflare Zaraz。"
+        },
+        {
+          "en": "Your website may load quickly on your laptop, but what do your visitors experience?",
+          "zh": "您的网站可能在您的笔记本电脑上加载很快，但您的访客体验如何？"
+        },
+        {
+          "en": "A different device or browser, a slower connection, or a visitor on another continent can produce a very different result.",
+          "zh": "不同的设备或浏览器、较慢的连接或来自其他大洲的访客都可能产生截然不同的结果。"
+        },
+        {
+          "en": "Real User Monitoring (RUM) tools such as Cloudflare RUM answer that question with performance measurements taken from real visits.",
+          "zh": "Cloudflare RUM 等真实用户监控 (RUM) 工具通过对真实访问进行的性能测量来回答这个问题。"
+        },
+        {
+          "en": "Cloudflare RUM is designed to be privacy-first : it sets no cookies.",
+          "zh": "Cloudflare RUM 的设计以隐私为先：它不设置 Cookie。"
+        },
+        {
+          "en": "It does read performance information from the visitor’s browser, though, and in some jurisdictions that access alone requires consent, even when no cookies or personal data are involved.",
+          "zh": "不过，它确实会读取访客浏览器的性能信息，在某些司法管辖区，即使不涉及 Cookie 或个人数据，仅访问这些信息也需要征得同意。"
+        },
+        {
+          "en": "For that reason, the default setup on the Free plan excludes visitors in the European Economic Area (EEA), the United Kingdom, and Switzerland .",
+          "zh": "因此，免费套餐的默认设置不包括来自欧洲经济区 (EEA)、英国和瑞士的访客。"
+        },
+        {
+          "en": "That leaves out regions accounting for more than one in five HTTP requests observed by Cloudflare Radar , including every visitor who would have agreed to be measured.",
+          "zh": "这不包括 Cloudflare Radar 观察到的五分之一以上 HTTP 请求所在的地区，其中包括所有同意被计量的访问者。"
+        },
+        {
+          "en": "If your site is slow in Frankfurt or Manchester, you can’t see it, and you can’t confirm that a fix worked.",
+          "zh": "如果您的网站在法兰克福或曼彻斯特的访问速度较慢，您就无法看到这一点，也无法确认修复措施是否有效。"
+        },
+        {
+          "en": "To make it easier to measure performance in these regions, while leaving the choice with each visitor, we are bringing Cloudflare RUM to Zaraz, our tag manager with a built-in consent management platform (CMP).",
+          "zh": "为了更轻松地衡量这些地区的性能，同时将选择权留给每位访客，我们将Cloudflare RUM引入到Zaraz，这是我们的标签管理器，内置了同意管理平台（CMP）。"
+        },
+        {
+          "en": "You choose the regions where Zaraz asks for consent, and in those regions RUM runs only for visitors who agree.",
+          "zh": "您可以选择 Zaraz 要求征得同意的地区，在这些地区，RUM 仅对同意的访客运行。"
+        },
+        {
+          "en": "It uses the same consent flow as the rest of your Zaraz tools and can even integrate with third-party CMPs, with no custom code to load the RUM beacon.",
+          "zh": "它使用与您的其他 Zaraz 工具相同的同意流程，甚至可以与第三方 CMP 集成，无需使用自定义代码来加载 RUM 信标。"
+        }
+      ]
+    },
+    {
+      "id": "df6ebe13072f3d78",
+      "sourceId": "bbc-world",
+      "category": "ai",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T13:08:04.000Z",
+      "sentences": [
+        {
+          "en": "Anthropic tries to block Claude AI from being used to crack security systems.",
+          "zh": "Anthropic 试图阻止 Claude AI 被用于破解安全系统。"
+        },
+        {
+          "en": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "zh": "科技巨头敦促各组织加强网络安全措施，以应对对人工智能攻击的担忧。"
+        }
+      ]
+    },
+    {
+      "id": "b6f7d6d4d5f93ecb",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T12:49:43.000Z",
+      "sentences": [
+        {
+          "en": "Iran in public shutdown over flu outbreak and gas shortages.",
+          "zh": "伊朗因流感疫情和天然气短缺而实施公共停摆。"
+        },
+        {
+          "en": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "zh": "伊朗领导人警告民众，由于美国袭击了伊朗的天然气基础设施，今年的冬天将更加严酷。"
+        }
+      ]
+    },
+    {
+      "id": "7462f04a9ff79f2c",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+      "publishedAt": "2026-12-09T12:32:30.000Z",
+      "sentences": [
+        {
+          "en": "Iran shuts government offices and businesses to save fuel as war strains energy supplies.",
+          "zh": "由于战争导致能源供应紧张，伊朗关闭政府机关和企业以节约燃料。"
+        },
+        {
+          "en": "President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability People in Iran: how are you affected by soaring costs?",
+          "zh": "总统因穿着衣服睡觉而受到嘲笑，以身作则，因为一日停电暴露了炼油能力的不足。伊朗人民：您是如何受到成本飙升的影响的？"
+        },
+        {
+          "en": "Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel.",
+          "zh": "伊朗已下令暂时关闭政府机关和企业，这明显承认了由于战争和持续制裁导致的能源供应短缺需要采取紧急措施来节约燃料。"
+        },
+        {
+          "en": "The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises.",
+          "zh": "周三的全国一日停电与一个公共假期有关，随着能源消耗的增加，这很可能是今年冬季多项紧急措施中的第一项。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "8a4ece953730d71c",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up.",
+          "zh": "“我在这孩子身上看到了自己”：马特·达蒙加入联合国自下而上的水资源融资倡议。"
+        },
+        {
+          "en": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14.",
+          "zh": "好莱坞明星马特·达蒙（Matt Damon）在赞比亚农村遇到一位梦想成为护士的女学生时，他回想起自己14岁时的情景。"
+        },
+        {
+          "en": "On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
+          "zh": "周三，她在阿布扎比举行的联合国水事会议上表示，如果不是在她偏远的家附近有一口井，她永远也不会上学。"
+        }
+      ]
+    },
+    {
+      "id": "c6893394c9096693",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing.",
+          "zh": "自2000年以来，疟疾防治工作已挽救了1500万人的生命，但进展正在放缓。"
+        },
+        {
+          "en": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
+          "zh": "世界卫生组织（WHO）周三表示，自2000年以来，全球防治疟疾的努力已避免了约25亿例疟疾病例，并挽救了1500万人的生命。"
+        }
+      ]
+    },
+    {
+      "id": "6c6b3b848cff4834",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response.",
+          "zh": "安全理事会直播：刚果民主共和国持续的战斗影响埃博拉疫情的应对工作。"
+        },
+        {
+          "en": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
+          "zh": "联合国安理会周三召开会议，讨论刚果民主共和国（刚果（金））的局势。该国正经历最严重的埃博拉疫情，自5月以来已出现近13000例病例，超过6000人死亡。"
+        }
+      ]
+    },
+    {
+      "id": "0f927599073e80bc",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "UN rights chief warns of worsening conflicts, shrinking freedoms.",
+          "zh": "联合国人权事务主管警告冲突加剧、自由萎缩。"
+        },
+        {
+          "en": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental freedoms, the UN’s top rights official said on Wednesday.",
+          "zh": "联合国最高人权事务官员周三表示，面对基本自由所受到的日益严峻的威胁，人权活动家们正表现出非凡的勇气，从冒着生命危险运送援助物资的苏丹青年，到在墨西哥侥幸逃过暗杀企图的土著电台记者，莫不如此。"
+        }
+      ]
+    },
+    {
+      "id": "781041670c0c2b8c",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Civilian harm in Ukraine at highest level since early 2022, new report finds.",
+          "zh": "新报告显示，乌克兰平民伤亡人数创2022年初以来的最高水平。"
+        },
+        {
+          "en": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and burying those sheltering inside.",
+          "zh": "11月2日，平民聚集在乌克兰扎波罗热州前线定居点科米舒瓦哈的一所地下学校领取人道主义援助物资，此时俄罗斯的滑翔式航空炸弹袭来，炸塌了建筑，将躲在里面的人掩埋。"
+        }
+      ]
+    },
+    {
+      "id": "ca0df0bbb4c61267",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Humanitarian truce needed in DRC to contain Ebola, WHO warns.",
+          "zh": "世卫组织警告：刚果民主共和国需要人道主义停火以遏制埃博拉疫情。"
+        },
+        {
+          "en": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly Ebola epidemic.",
+          "zh": "在周三的联合国安理会会议上，世界卫生组织负责人呼吁在刚果民主共和国（DRC）实行六个月的人道主义停火，以便卫生工作队能够遏制致命的埃博拉疫情。"
+        }
+      ]
+    },
+    {
+      "id": "09e680a2f828eb40",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen.",
+          "zh": "世界新闻摘要：为缅甸筹集20亿美元；苏丹青尼罗州流离失所者人数翻倍；也门孕妇面临风险。"
+        },
+        {
+          "en": "The UN and partners launched a $2 billion appeal to provide life-saving assistance and protection to 11.1 million people in Myanmar in 2027.",
+          "zh": "联合国及其合作伙伴发起了20亿美元的呼吁，旨在2027年为缅甸1110万人提供救生援助和保护。"
+        }
+      ]
+    },
+    {
+      "id": "db9f3e34b6a28288",
+      "sourceId": "google-blog",
+      "category": "science",
+      "title": "Bringing a Google quantum computer to MIT’s campus",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "publishedAt": "2026-12-09T11:30:00.000Z",
+      "sentences": [
+        {
+          "en": "Bringing a Google quantum computer to MIT’s campus.",
+          "zh": "将一台谷歌量子计算机带到麻省理工学院的校园。"
+        },
+        {
+          "en": "MIT will site Google’s first on-premises commercial quantum computer at the new Quantum Systems Laboratory.",
+          "zh": "麻省理工学院将在新的量子系统实验室中安置谷歌的第一台本地商业量子计算机。"
+        }
+      ]
+    },
+    {
+      "id": "168b07007d8d5ae1",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T10:33:42.000Z",
+      "sentences": [
+        {
+          "en": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say.",
+          "zh": "沙特官员称，胡塞武装的导弹击中利雅得摩天大楼，造成至少13人受伤。"
+        },
+        {
+          "en": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "zh": "也门受伊朗支持的胡塞叛军在周二晚上的袭击之前曾警告说，他们正准备袭击王国塔。"
+        }
+      ]
+    },
+    {
+      "id": "dd79db1d4a28682a",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-09T09:31:05.000Z",
+      "sentences": [
+        {
+          "en": "Tracing the victims of one of Russia's deadliest attacks on Ukraine.",
+          "zh": "追溯俄罗斯对乌克兰发动的一次最致命袭击的受害者。"
+        },
+        {
+          "en": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+          "zh": "英国广播公司（BBC）的莎拉·雷恩斯福德（Sarah Rainsford）追溯了在俄罗斯对乌克兰的一次最致命袭击中丧生的人的故事。"
+        }
+      ]
+    },
+    {
+      "id": "f36b4e696c544fa6",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Year in Search 2026: Explore this year’s top trending searches.",
+      "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+      "publishedAt": "2026-12-09T08:01:00.000Z",
+      "sentences": [
+        {
+          "en": "Year in Search 2026: Explore this year’s top trending searches.",
+          "zh": "2026 年度搜索：探索今年的热门搜索。"
+        },
+        {
+          "en": "Google's 2026 Year in Search reveals the top trending queries, from global sports moments to viral questions.",
+          "zh": "Google 的 2026 年度搜索揭示了最热门的搜索词，涵盖从全球体育盛事到热门话题等内容。"
+        }
+      ]
+    },
+    {
+      "id": "d425ca3e285b0f97",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "How people searched in new ways in 2026",
+      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+      "publishedAt": "2026-12-09T08:01:00.000Z",
+      "sentences": [
+        {
+          "en": "How people searched in new ways in 2026.",
+          "zh": "2026 年人们以新方式进行搜索的情况。"
+        },
+        {
+          "en": "From longer follow-ups to visual searches and help getting things done, see how people used Google Search in 2026.",
+          "zh": "从更长时间的跟进到视觉搜索，再到帮助完成任务，了解人们在 2026 年是如何使用 Google 搜索的。"
+        }
+      ]
+    },
+    {
+      "id": "1d7596c150670d26",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "sentences": [
+        {
+          "en": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+          "zh": "我们欢迎新邻居入驻伦敦的 Platform 37 办公楼。"
+        },
+        {
+          "en": "When we first envisioned Platform 37, our ambition went far beyond building a new workplace.",
+          "zh": "当我们最初构想Platform 37时，我们的雄心远不止于打造一个新工作场所。"
+        },
+        {
+          "en": "We wanted to create a place of possibility — a space where ideas and entrepr…",
+          "zh": "我们希望打造一个充满可能性的场所——一个让创意和创业……"
+        }
+      ]
+    },
+    {
+      "id": "38b28f8241026bfe",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India",
+      "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
+      "publishedAt": "2026-12-09T06:37:56.000Z",
+      "sentences": [
+        {
+          "en": "Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India.",
+          "zh": "在印度，为了大规模搜捕从动物园逃跑的食人老虎，人们出动了大象。"
+        },
+        {
+          "en": "The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones and several elephants, were deployed to capture the 12-year-old male who escaped from a zoo.",
+          "zh": "这只孟加拉虎被称为T37，但在社交媒体上被广泛改名为“老虎库马尔”，它于周六从泰米尔纳德邦的一家动物园的围栏中溜出。在印度南部搜捕这只食人虎的大规模行动已进入第四天，数百名人员（包括特种作战部队）、无人机和多头大象被派往捕捉这只12岁的雄性老虎，它此前从动物园中逃脱。"
+        },
+        {
+          "en": "The Bengal tiger – know officially as T37 but since widely renamed as “Tiger Kumar” on social media – slipped out of his cage at a zoo in Chennai, Tamil Nadu, on Saturday morning, after he managed to break through a rusty lock.",
+          "zh": "这只孟加拉虎——官方编号为T37，但因在社交媒体上被广泛称为“老虎库马尔”——于周六上午从泰米尔纳德邦钦奈市的一家动物园的笼子里溜了出来，此前它设法撬开了生锈的锁。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "e6da129e052f6816",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+      "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+      "publishedAt": "2026-12-09T05:03:03.000Z",
+      "sentences": [
+        {
+          "en": "CIA downplayed Havana syndrome medical findings, House committee report finds.",
+          "zh": "众议院委员会报告指出，中央情报局淡化了“哈瓦那综合征”的医学发现。"
+        },
+        {
+          "en": "House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the unexplained neurological condition reported by hundreds US government employees overseas.",
+          "zh": "众议院委员会的解密报告发现，情报机构曾指示医学专家避免使用“脑损伤”一词，但对于该病症的成因问题却未予解答。美国众议院委员会表示，对政府处理哈瓦那综合征情况的调查发现，情报官员一直在淡化数百名美国政府海外雇员报告的这种原因不明的神经系统疾病。"
+        },
+        {
+          "en": "The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment.",
+          "zh": "由共和党人领导的情报委员会表示，包括中央情报局在内的多个机构无视医学专家关于脑损伤的调查结果，过分重视一项政府研究，并嘲笑这种神秘疾病的受害者。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "ec6eca66b23df692",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "publishedAt": "2026-12-09T04:31:29.000Z",
+      "sentences": [
+        {
+          "en": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules.",
+          "zh": "新西兰高等法院裁定，新西兰“模糊”的减排计划不合法。"
+        },
+        {
+          "en": "High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled.",
+          "zh": "高等法院表示，当前的减排计划“力度不够”，同时抨击政府在气候行动方面“承诺模糊”。新西兰高等法院裁定，新西兰的温室气体减排计划“不合法”，因为该计划力度太弱，内容过于模糊。"
+        },
+        {
+          "en": "The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.” Continue reading..",
+          "zh": "新西兰政府负有减少排放的法定义务，而这起诉讼——同类案件中的首例——裁定，联合政府的减排计划“力度不够”。继续阅读……"
+        }
+      ]
+    },
+    {
+      "id": "55a6cdd3cd3c5a46",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
+      "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
+      "publishedAt": "2026-12-09T02:14:23.000Z",
+      "sentences": [
+        {
+          "en": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court.",
+          "zh": "被指控谋杀泰国青少年的澳大利亚男子在法庭经历混乱的一天后将出庭作证。"
+        },
+        {
+          "en": "Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase Get our breaking news email , free app or daily news podcast The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement.",
+          "zh": "西蒙·彼得·卡曼（Simon Peter Carman）在被指控谋杀17岁的Tunchanok Donhomla并将她的尸体塞进行李箱的法庭上显得困惑不已。订阅我们的突发新闻电子邮件、免费应用程序或每日新闻播客。这名被指控谋杀泰国少女并将尸体弃置于行李箱的澳大利亚男子对自己的辩护表示深切担忧，他在法庭上与律师争论，并要求翻译更改其陈述的部分内容。"
+        },
+        {
+          "en": "Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday.",
+          "zh": "来自珀斯的西蒙·彼得·卡曼（Simon Peter Carman）似乎对该案感到困惑，周二在芭堤雅省法院为期三天的庭审期间，他在旁听席上开始讲述他自己的事件版本。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "03c2db5bfcdf675f",
+      "sourceId": "github-blog",
+      "category": "open-source",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "publishedAt": "2026-12-08T20:06:26.000Z",
+      "sentences": [
+        {
+          "en": "Secure your repository in two minutes with gh secure.",
+          "zh": "使用 gh secure 在两分钟内保护您的代码仓库。"
+        },
+        {
+          "en": "Maintainers care about security, but we hear again and again they often aren’t sure where to get started.",
+          "zh": "维护者关心安全性，但我们一次又一次地听到他们常常不确定从哪里入手。"
+        },
+        {
+          "en": "You shouldn’t need a tour of repository settings to turn on basic security protections.",
+          "zh": "您无需浏览代码仓库设置即可启用基本安全保护。"
+        },
+        {
+          "en": "gh secure , a free GitHub CLI extension from the GitHub Security Lab, checks what’s enabled and helps you configure what’s missing.",
+          "zh": "gh secure是 GitHub 安全实验室推出的一款免费 GitHub CLI 扩展，它可以检查已启用的功能，并帮助您配置缺失的功能。"
+        },
+        {
+          "en": "Getting started With administrator access to a public repository, you can use gh secure to configure these five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL.",
+          "zh": "入门通过对公共仓库的管理员访问权限，您可以使用 gh secure 配置以下五项安全功能：分支保护、私有漏洞报告、带推送保护的密钥扫描、Dependabot 警报和安全更新，以及使用 CodeQL 进行代码扫描。"
+        },
+        {
+          "en": "To get started, install with gh extension install GitHubSecurityLab/gh-secure and run gh secure --yes gh secure does not change your source code, only the repository settings.",
+          "zh": "要开始使用，请使用 gh extension install GitHubSecurityLab/gh-secure 进行安装，然后运行 gh secure --yes。gh secure 不会更改您的源代码，只会更改仓库设置。"
+        },
+        {
+          "en": "Enabling Dependabot, secret scanning, and code scanning will notify you when there are security issues in your codebase that need attention, but will not change your code without your approval.",
+          "zh": "启用 Dependabot、机密扫描和代码扫描后，当您的代码库中存在需要注意的安全问题时，系统会通知您，但不会在未经您批准的情况下更改您的代码。"
+        },
+        {
+          "en": "You can preview every change without applying any by running with the --dry-run option.",
+          "zh": "您可以通过使用 --dry-run 选项来运行，预览每项更改，而无需应用任何更改。"
+        },
+        {
+          "en": "Earlier this year, GitHub published \"6 security settings every GitHub maintainer should enable this week\" .",
+          "zh": "今年早些时候，GitHub 发布了“每个 GitHub 维护者本周都应启用的 6 项安全设置”。"
+        },
+        {
+          "en": "It's a good list, and gh secure covers most of the same ground without the clicking.",
+          "zh": "这是一个不错的列表，而 gh secure 涵盖了大部分相同的内容，但无需点击。"
+        },
+        {
+          "en": "The rest of this post goes through the five settings gh secure activates, what each one does, and what an attacker can do to your project when it's off.",
+          "zh": "本文的其余部分将介绍gh secure激活的五项设置、每项设置的作用，以及在这些设置关闭时攻击者可以对您的项目做什么。"
+        },
+        {
+          "en": "Branch protection: What it stops In 2021, an attacker pushed a backdoor into PHP’s source code under the commit message [skip-ci] Fix typo .",
+          "zh": "分支保护：它能阻止什么2021 年，一名攻击者在提交消息 [skip-ci] Fix typo 下将后门推送到 PHP 的源代码中。"
+        }
+      ]
+    },
+    {
+      "id": "e613078a766525c7",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T19:15:56.000Z",
+      "sentences": [
+        {
+          "en": "Batman and Daredevil comic book author Frank Miller dies at 69.",
+          "zh": "《蝙蝠侠》和《夜魔侠》漫画作者弗兰克·米勒去世，享年69岁。"
+        },
+        {
+          "en": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+          "zh": "据其家人在一份声明中表示，米勒因心血管疾病去世，他以其广受好评的漫画系列而闻名，其中包括《罪恶之城》和《300勇士》。"
+        }
+      ]
+    },
+    {
+      "id": "70b5f85577803d02",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Making sites using Cloudflare easier to find",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "publishedAt": "2026-12-08T19:06:08.000Z",
+      "sentences": [
+        {
+          "en": "Making sites using Cloudflare easier to find.",
+          "zh": "让使用 Cloudflare 的网站更容易被找到。"
+        },
+        {
+          "en": "In October, we shared early results from our research pilot.",
+          "zh": "10 月，我们分享了研究试点项目的早期成果。"
+        },
+        {
+          "en": "Using insights from sites that made up only about 1% of Cloudflare&#x27;s network, OpenAI discovered and indexed hundreds of millions of web pages it hadn&#x27;t seen before.",
+          "zh": "利用仅占Cloudflare网络约1%的网站所提供的信息，OpenAI发现了数亿个此前从未见过的网页并进行了索引。"
+        },
+        {
+          "en": "Those pages were public — they were just hard to find.",
+          "zh": "这些页面是公开的，只是很难找到。"
+        },
+        {
+          "en": "The other 99% of our network wasn&#x27;t part of the pilot.",
+          "zh": "我们网络的其余99%没有参与试点。"
+        },
+        {
+          "en": "Starting January 15, 2027, we&#x27;re extending this to every site on Cloudflare, on every plan.",
+          "zh": "从2027年1月15日起，我们将把这项服务扩展到Cloudflare上的所有网站，适用于所有套餐。"
+        },
+        {
+          "en": "A new setting, Share site and page insights , helps your site get discovered, and helps search and AI services keep up as it changes.",
+          "zh": "“共享网站和页面洞见”是一项新设置，有助于您的网站被发现，并帮助搜索和人工智能服务跟上网站的变化。"
+        },
+        {
+          "en": "The goal is for more of your pages to be found, with fewer wasted requests to your site.",
+          "zh": "目标是让更多您的网页被找到，同时减少对您网站的无效请求。"
+        },
+        {
+          "en": "We&#x27;re enabling it for everyone, but you remain in control.",
+          "zh": "我们会为所有人启用此功能，但您仍可自行掌控。"
+        },
+        {
+          "en": "A single switch in your dashboard turns it off.",
+          "zh": "只需在仪表板上拨动一个开关即可将其关闭。"
+        },
+        {
+          "en": "Here&#x27;s what we share, what we don&#x27;t, how your existing controls apply, and how to opt out.",
+          "zh": "以下是我们分享的内容、不分享的内容、您现有的控制措施如何适用，以及如何选择不参与。"
+        },
+        {
+          "en": "Being found comes first How people find information is changing.",
+          "zh": "被找到是第一位的人们查找信息的方式正在发生变化。"
+        }
+      ]
+    },
+    {
+      "id": "35bebc41092bb514",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-08T18:58:15.000Z",
+      "sentences": [
+        {
+          "en": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China.",
+          "zh": "与Megaspeed有关联的高管被指控将价值数十亿美元的Nvidia芯片转运至中国。"
+        },
+        {
+          "en": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "zh": "Megaspeed是一家新加坡公司，身处当前围绕Nvidia的丑闻漩涡之中。"
+        }
+      ]
+    },
+    {
+      "id": "0b39f61a8fbb2848",
+      "sourceId": "k8s-blog",
+      "category": "cloud",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers.",
+          "zh": "Kueue现已与Karpenter兼容：使用CapacityBuffers实现容量感知式准入。"
+        },
+        {
+          "en": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.",
+          "zh": "许多团队在随需求增长和缩减的集群上运行批处理和AI/ML工作负载。"
+        },
+        {
+          "en": "Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need.",
+          "zh": "Kueue 决定这些工作负载何时可以启动，而 Karpenter 等自动扩缩器则添加它们所需的节点。"
+        },
+        {
+          "en": "Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready.",
+          "zh": "到目前为止，Kueue可以在Karpenter为其提供节点之前接纳作业，因为Kueue无法向Karpenter请求容量并等待其准备就绪。"
+        },
+        {
+          "en": "Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap.",
+          "zh": "Kueue v0.21 添加了 CapacityBuffer 准入检查，这是一项弥补这一缺陷的alpha功能。"
+        },
+        {
+          "en": "Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it.",
+          "zh": null
+        },
+        {
+          "en": "Quota is not capacity Kueue admits a workload when its ClusterQueue has enough quota for it.",
+          "zh": null
+        },
+        {
+          "en": "Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not how many nodes exist right now.",
+          "zh": null
+        },
+        {
+          "en": "On a cluster that scales with demand, the nodes for that quota may not exist yet.",
+          "zh": null
+        },
+        {
+          "en": "For example, a team can have quota for 16 GPUs while the cluster has no GPU nodes at all, because they are only added when needed.",
+          "zh": null
+        },
+        {
+          "en": "When Kueue admits such a workload, the job starts and creates its Pods, but there is nowhere to run them yet.",
+          "zh": null
+        },
+        {
+          "en": "The Pods stay Pending until the new nodes are ready, and while they wait, the workload holds quota that other workloads in the queue could have used.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "a14bb7ee5f1982f8",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Introducing Nano Banana 3 and a fresh new image experience in Gemini.",
+          "zh": "隆重推出 Nano Banana 3 和 Gemini 的全新图像体验。"
+        },
+        {
+          "en": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
+          "zh": "在 Gemini 应用中推出 Nano Banana 3，为您的视觉工作流程带来样式包和精准编辑控件。"
+        }
+      ]
+    },
+    {
+      "id": "8d193911d3e2dcd4",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+      "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Nano Banana 3 comes to Google Pics, bringing layer-based editing and sharper visuals.",
+          "zh": "Nano Banana 3 现已登陆 Google Pics，带来基于图层的编辑功能和更清晰的视觉效果。"
+        },
+        {
+          "en": "Google Pics now features Nano Banana 3, unlocking layer-based editing, sharper visuals, and one-click tools.",
+          "zh": "Google Pics现已推出Nano Banana 3，提供基于图层的编辑功能、更清晰的视觉效果和一键式工具。"
+        },
+        {
+          "en": "See what's new.",
+          "zh": "查看最新信息"
+        }
+      ]
+    },
+    {
+      "id": "a0f20cadbcc4aa02",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Create comics with Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Create comics with Gemini Notebook.",
+          "zh": "使用 Gemini Notebook 创作漫画。"
+        },
+        {
+          "en": "Turn your notes into comics with Google's Gemini Notebook and the Nano Banana 3 model.",
+          "zh": "使用 Google 的 Gemini Notebook 和 Nano Banana 3 模型，将您的笔记变成漫画。"
+        },
+        {
+          "en": "Customize styles and see how to create your own.",
+          "zh": "自定义样式，并了解如何创建自己的样式。"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
