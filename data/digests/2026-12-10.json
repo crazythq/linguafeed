@@ -1,0 +1,883 @@
+{
+  "date": "2026-12-10",
+  "collectedAt": "2026-12-11T13:50:36.612Z",
+  "items": [
+    {
+      "id": "09251f44e10f051b",
+      "sourceId": "cloudflare-blog",
+      "category": "security",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "publishedAt": "2026-12-10T14:02:57.000Z",
+      "sentences": [
+        {
+          "en": "What we learned from scaling Git to 40 million repos in 3 months.",
+          "zh": "我们在 3 个月内将 Git 扩展到 4000 万个仓库的过程中学到了什么。"
+        },
+        {
+          "en": "Git is scaling at a rate we have never seen before.",
+          "zh": "Git 的扩展速度前所未有。"
+        },
+        {
+          "en": "Across the industry, every major provider is taking the same approach to rearchitecting Git for agentic development: taking one massive monorepo and scaling it so thousands of agents, developers, and CI runners can push and pull from it at the same time.",
+          "zh": "在整个行业中，每个主要提供商都在采用相同的方法来重新设计适用于代理开发（agentic development）的Git：采用一个庞大的monorepo，并对其进行扩展，以便数千个代理、开发者和CI Runner可以同时从中推送和拉取。"
+        },
+        {
+          "en": "At Cloudflare, we have seen our customers take a different approach to scaling, using Artifacts.",
+          "zh": "在Cloudflare，我们看到我们的客户使用Artifacts采取了不同的扩展方法。"
+        },
+        {
+          "en": "Instead of everyone working inside one giant codebase, platforms and agents are spinning up repositories on demand: a new repo for every project, every agent session, and every task.",
+          "zh": "平台和代理不再让每个人都在一个庞大的代码库中工作，而是根据需要创建代码仓库：为每个项目、每个代理会话和每项任务创建一个新的代码仓库。"
+        },
+        {
+          "en": "When you have tens of millions of repositories instead of one big one, you optimize for a completely different set of things: near-instant repo creation, strict isolation between every repo, zero overhead when a repo is idle, and fast programmatic access without spinning up a sandbox.",
+          "zh": "当您拥有数千万个代码仓库而不是一个大型代码仓库时，您需要针对完全不同的事项进行优化：近乎即时的代码仓库创建、每个代码仓库之间的严格隔离、代码仓库空闲时的零开销，以及无需启动沙盒的快速编程访问。"
+        },
+        {
+          "en": "Over the last 90 days, Cloudflare Artifacts has grown roughly 5x in the last 90 days to more than 40 million repositories, with over 500,000 repositories created a day, serving about 1.5 billion operations per month.",
+          "zh": "在过去90天里，Cloudflare Artifacts的规模增长了约5倍，达到了超过4000万个代码仓库，每天创建的代码仓库超过50万个，每月处理的操作量约为15亿次。"
+        },
+        {
+          "en": "Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier.",
+          "zh": "Artifacts现已面向所有Cloudflare客户（包括免费套餐用户）正式发布（GA）。"
+        },
+        {
+          "en": "Today we’ll share how we got to our current scale, what we learned along the way, and how we rearchitected our infrastructure for the next wave of growth.",
+          "zh": "今天，我们将分享我们是如何发展到当前规模的，我们在这一过程中学到了什么，以及我们是如何重新设计基础设施以迎接下一波增长的。"
+        },
+        {
+          "en": "What 40M+ repos actually look like Here are the kinds of workloads we’re seeing on Artifacts: First, we are seeing high repository creation rates, peaking at up to 750,000 new repositories in a single day.",
+          "zh": null
+        },
+        {
+          "en": "That is mostly driven by platforms where users spin up new projects on demand, and most of these repos are much smaller and shorter lived than traditional codebases, with a median size of about 120 KB.",
+          "zh": null
+        },
+        {
+          "en": "A large share of those projects don&#x27;t start from an empty repo, either.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "299cadbfc45fb80e",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Introducing Cloud Workload Security: A policy check before cloud changes.",
+          "zh": null
+        },
+        {
+          "en": "Most cloud security tools detect misconfigurations after deployment.",
+          "zh": null
+        },
+        {
+          "en": "Whether it is a database left public or an overly permissive IAM policy, by the time an alert fires, the risky resource is already live — adding to a backlog of issues for security teams to investigate, and developers to fix retroactively.",
+          "zh": null
+        },
+        {
+          "en": "Beyond the operational drag, this reactive approach leaves a window of exposure, and particularly for teams under strict compliance requirements, that window of exposure is simply not acceptable.",
+          "zh": null
+        },
+        {
+          "en": "Cloud Workload Security (CWS) takes a different approach by moving the security check directly into the API request path.",
+          "zh": null
+        },
+        {
+          "en": "Today, we are introducing CWS in beta with support for AWS, Google Cloud, and Cloudflare APIs.",
+          "zh": null
+        },
+        {
+          "en": "Bringing Kivera’s technology to Cloudflare, CWS operates as a proxy deployed locally within your environment, ensuring you maintain full ownership of your data and logs.",
+          "zh": null
+        },
+        {
+          "en": "It evaluates the API calls made by developers, CI/CD pipelines, or workloads against your defined guardrails.",
+          "zh": null
+        },
+        {
+          "en": "If a request breaks policy, it is blocked inline, returning actionable feedback to the caller.",
+          "zh": null
+        },
+        {
+          "en": "Developers get immediate feedback to fix their deployment code before the infrastructure is ever created, stopping misconfigurations at the source.",
+          "zh": null
+        },
+        {
+          "en": "Meanwhile, security teams can forward all event data directly to SIEMs like Splunk for centralized auditing.",
+          "zh": null
+        },
+        {
+          "en": "Different tools, the same cloud APIs There are countless ways a developer can deploy to the cloud.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "434949cb8125c2fe",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Intelligent eyewear is here: 10 ways to get the most out of your frames",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Intelligent eyewear is here: 10 ways to get the most out of your frames.",
+          "zh": "智能眼镜已然问世：充分发挥镜架功能的10种方式。"
+        },
+        {
+          "en": "Our new intelligent eyewear from Gentle Monster and Warby Parker is available today.",
+          "zh": "我们与Gentle Monster和Warby Parker合作推出的新款智能眼镜现已上市。"
+        },
+        {
+          "en": "Try these 10 hands-free features.",
+          "zh": "试试这 10 项免提功能。"
+        }
+      ]
+    },
+    {
+      "id": "367ab0ba484bc858",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "publishedAt": "2026-12-10T12:00:27.000Z",
+      "sentences": [
+        {
+          "en": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister.",
+          "zh": "英国大臣表示，在苏丹战争中将饥饿武器化是对人类的“侮辱”。"
+        },
+        {
+          "en": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict.",
+          "zh": "英国非洲事务大臣克里斯蒂·麦克尼尔（Kirsty McNeill）表示，报告显示饥饿已成为“对无辜平民蓄意施加的策略”。在研读一份关于苏丹冲突的报告后，她表示，在苏丹将饥饿作为战争武器的做法“是对我们共同人性的侮辱”。"
+        },
+        {
+          "en": "The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages.",
+          "zh": "信息韧性中心（CIR）的调查指责苏丹政府武装部队利用粮食短缺。"
+        },
+        {
+          "en": "But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty.",
+          "zh": "但报告指出，他们的准军事敌人——快速支援部队——罪行更加严重。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "605b8be5389d053f",
+      "sourceId": "google-blog",
+      "category": "science",
+      "title": "How we’re supporting a quantum-ready workforce in Illinois.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "How we’re supporting a quantum-ready workforce in Illinois.",
+          "zh": "我们如何为伊利诺伊州的量子就绪型劳动力提供支持。"
+        },
+        {
+          "en": "Google is investing $3 million to train over 18,000 Illinoisans for quantum and tech jobs at the new Illinois Quantum Park.",
+          "zh": "谷歌将投资300万美元，在新落成的伊利诺伊州量子园区（Illinois Quantum Park）为超过1.8万名伊利诺伊州居民提供量子和科技岗位的培训。"
+        },
+        {
+          "en": "Find out how.",
+          "zh": "了解如何实现。"
+        }
+      ]
+    },
+    {
+      "id": "ed1e48d27e54cd51",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027.",
+          "zh": "“与儿童站在一起”：联合国儿童基金会发起2027年76.3亿美元的募捐呼吁。"
+        },
+        {
+          "en": "The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.",
+          "zh": "联合国儿童权利机构联合国儿童基金会（UNICEF）正在寻求76.3亿美元的资金，以便在明年向全球7300万名儿童提供救生援助。"
+        }
+      ]
+    },
+    {
+      "id": "ddaba7434a1ce89c",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen.",
+          "zh": "缅甸：随着贫困和流离失所现象加剧，越来越多的家庭开始种植罂粟。"
+        },
+        {
+          "en": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026.",
+          "zh": "2026年，缅甸的罂粟种植面积增加了9%，达到58100公顷。"
+        },
+        {
+          "en": "Cultivation in northern Shan State increased by 48 per cent.",
+          "zh": "掸邦北部的种植面积增加了48%。"
+        },
+        {
+          "en": "Buying food is the main reason farmers give for growing opium.",
+          "zh": "购买食物是农民种植罂粟的主要原因。"
+        }
+      ]
+    },
+    {
+      "id": "5afdff43bd07faf6",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council LIVE: Afghanistan in the spotlight",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council LIVE: Afghanistan in the spotlight.",
+          "zh": "安全理事会直播：聚焦阿富汗。"
+        },
+        {
+          "en": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current situation on the ground.",
+          "zh": "在零星发生的致命暴力事件、鸦片产量飙升、饥饿加剧以及要求塔利班终止对妇女和女童的歧视性限制的呼声日益高涨的背景下，联合国安理会于周四将重点放在阿富汗问题上，联合国高级官员和民间社会就当前当地局势进行了通报。"
+        }
+      ]
+    },
+    {
+      "id": "83c08f9fad7ff077",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "‘A minister of water without water’: UN conference closes with call for action, not just talk.",
+          "zh": "“没有水的‘水利部长’”：联合国会议闭幕时呼吁采取行动，而不仅仅是空谈。"
+        },
+        {
+          "en": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper.",
+          "zh": "对于本周齐聚阿布扎比的大多数部长来说，水资源短缺只是政策文件中的一行文字。"
+        },
+        {
+          "en": "For Pemmy Majodina, it is something she grew up with – and her home village still lives with it.",
+          "zh": "对于佩米·马约迪纳（Pemmy Majodina）来说，这是她从小就接触到的东西，她的家乡至今仍与它共存。"
+        }
+      ]
+    },
+    {
+      "id": "b50ff7230f2ad1f7",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties.",
+          "zh": "南苏丹：870万人面临严重饥饿，创历史新高，五个州面临饥荒风险。"
+        },
+        {
+          "en": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
+          "zh": "周四，联合国三个机构发出警告称，由于干旱和冲突破坏了今年的收成，预计明年青黄不接季节，南苏丹将有创纪录的870万人面临严重粮食不安全的局面。"
+        }
+      ]
+    },
+    {
+      "id": "269f970e20a3ff54",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen.",
+          "zh": "世界新闻简讯：加沙发生致命洪灾，人权受到侵犯，也门面临饥荒风险。"
+        },
+        {
+          "en": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure.",
+          "zh": "随着暴雨持续袭击加沙地带，该地又有更多人被杀、受伤和流离失所。基础设施严重受损，许多人生活在不安全的条件下。"
+        },
+        {
+          "en": "The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six structures since last evening, including three war-damaged buildings.",
+          "zh": "联合国人道主义事务协调厅（OCHA）周四发布了这一警告，此前自昨晚以来已有六座建筑坍塌，其中包括三座受战争破坏的建筑。"
+        }
+      ]
+    },
+    {
+      "id": "9f6d15b22945cb40",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns.",
+          "zh": "联合国顾问警告称，随着新风险的出现，预防种族灭绝需要加大投入。"
+        },
+        {
+          "en": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
+          "zh": "联合国防止灭绝种族罪行问题特别顾问周四警告称，在全球紧张局势加剧、技术快速变革以及国际法律秩序面临挑战的背景下，国际社会必须加大对防止灭绝种族罪行的投入。"
+        }
+      ]
+    },
+    {
+      "id": "201d8071241e9e9b",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief.",
+          "zh": "“这是政治问题”：联合国项目事务厅（UNOPS）负责人表示，联合国已准备好协助将关键物资运过黑海。"
+        },
+        {
+          "en": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
+          "zh": "联合国项目事务厅（UNOPS）负责人周四表示，联合国可以建立一个机制，允许粮食、化肥和其他关键商品通过黑海运输，但前提是各方具备政治意愿。"
+        }
+      ]
+    },
+    {
+      "id": "343d391f454c9fed",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Chileans turn on far-right president who took power after election landslide",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "publishedAt": "2026-12-10T11:00:26.000Z",
+      "sentences": [
+        {
+          "en": "Chileans turn on far-right president who took power after election landslide.",
+          "zh": "智利人对在选举中以压倒性优势上台的极右翼总统表示不满。"
+        },
+        {
+          "en": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave?",
+          "zh": "随着人们对燃油价格上涨和公共开支削减的愤怒情绪高涨，何塞·安东尼奥·卡斯特的民意调查支持率大幅下滑。这股浪潮是否会平息？"
+        },
+        {
+          "en": "Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency.",
+          "zh": "拉丁美洲的“橙色”特朗普主义浪潮正在褪色。在以压倒性胜利上台执政八个月后，何塞·安东尼奥·卡斯特总统的支持率跌至其任期内的最低水平。"
+        },
+        {
+          "en": "Chileans across the political spectrum appear to be turning against their most rightwing president since Augusto Pinochet’s brutal dictatorship.",
+          "zh": "自奥古斯托·皮诺切特（Augusto Pinochet）的残暴独裁统治以来，智利各政治派别的民众似乎都在与这位最右翼的总统作对。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "372ed3155ea723c8",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium.",
+          "zh": null
+        },
+        {
+          "en": "On January 2, 2027, Cloudflare will stop offering its public DNS resolver 1.1.1.1 in Belgium, as a result of a recent court order directed at online infringement.",
+          "zh": null
+        },
+        {
+          "en": "On that date, 1.1.1.1 will stop answering requests from clients with IP addresses geolocated to Belgium.",
+          "zh": null
+        },
+        {
+          "en": "That means that those organizations or individuals still relying on 1.1.1.1 in Belgium will find themselves unable to access websites or applications, without explanation.",
+          "zh": null
+        },
+        {
+          "en": "Because we know the importance of a functioning Internet, we are alerting the public now so that affected users can change their DNS resolvers and avoid interruption.",
+          "zh": null
+        },
+        {
+          "en": "We do not take this step lightly, and we are genuinely sad for what it means for the Internet in Belgium and more broadly.",
+          "zh": null
+        },
+        {
+          "en": "In the long term, driving reliable, secure, and privacy-protecting DNS resolvers out of the market harms Internet users while doing nothing to meaningfully prevent online piracy.",
+          "zh": null
+        },
+        {
+          "en": "In the short term, shutting down a public DNS resolver in a country creates a real risk of significant disruptions.",
+          "zh": null
+        },
+        {
+          "en": "But removing 1.1.1.1 from Belgium is our only viable option for avoiding substantial court-ordered penalties.",
+          "zh": null
+        },
+        {
+          "en": "The French-speaking Commercial Court of Brussels, at the request of rightsholders DAZN and The 12th Player, has directed Cloudflare, Google, and Cisco to block access to allegedly infringing websites through each company’s public DNS resolver, and imposed penalties of €100,000 per day of noncompliance.",
+          "zh": null
+        },
+        {
+          "en": "Just as Quad9 recently exited France , we are forced to take the same step in Belgium because blocking websites through 1.1.1.1 would require fundamental changes to our service that are both unworkable and deeply problematic.",
+          "zh": null
+        },
+        {
+          "en": "We have appealed the underlying court order in this case and will continue to fight against these sorts of blocking efforts.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "ce369ee63413af25",
+      "sourceId": "guardian-world",
+      "category": "business",
+      "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+      "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+      "publishedAt": "2026-12-10T07:58:30.000Z",
+      "sentences": [
+        {
+          "en": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says.",
+          "zh": "希利表示，在这次贸易访问之后，印度企业将在英国创造超过2600个工作岗位。"
+        },
+        {
+          "en": "Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said.",
+          "zh": "英国财政大臣在访问德里期间宣布5亿英镑的贸易和投资额，代表团寻求在印度达成更多交易。英国政府表示，在约翰·希利（John Healey）的德里贸易访问之后，印度公司将在英国创造2600多个工作岗位。"
+        },
+        {
+          "en": "The chancellor is in India for an economic and financial dialogue with his counterpart, bringing a business delegation seeking to do more deals in the country.",
+          "zh": "德国总理正在印度与他的同行进行经济和金融对话，并带上了一个希望在该国达成更多交易的商业代表团。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "147127eda4b88905",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "publishedAt": "2026-12-10T06:00:20.000Z",
+      "sentences": [
+        {
+          "en": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan.",
+          "zh": "阿联酋“试图胁迫”联合国调查员，原因是其与走私武器进入苏丹有关。"
+        },
+        {
+          "en": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations.",
+          "zh": "独家报道：据《卫报》查阅的文件显示，阿联酋外交官拉娜·努塞贝赫（Lana Nusseibeh）竞选联合国领导职务一事再次引发争议。根据这些文件，阿联酋曾试图“欺凌”一名联合国调查员，该调查员发现了将该海湾国家与一条向苏丹走私武器的路线联系起来的证据。这些文件再次引发了有关拉娜·努塞贝赫竞选联合国领导职务的争议。"
+        },
+        {
+          "en": "The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
+          "zh": "《卫报》查阅的文件显示，阿联酋官员敦促联合国调查一名独立专家，该专家整理了从阿联酋飞往乍得的可疑航班数据，而乍得是监测非法武器贩运至苏丹的地点。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "ddfaa3eb90a0233f",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "publishedAt": "2026-12-10T06:00:20.000Z",
+      "sentences": [
+        {
+          "en": "Top retailers sold real ostrich feathers labelled as fake, investigation finds.",
+          "zh": "调查发现，顶级零售商销售的真鸵鸟羽毛被标为假货。"
+        },
+        {
+          "en": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found.",
+          "zh": "活动人士表示，购物者在不知不觉中支持了一个可能让鸟类遭受痛苦拔毛的行业。一项调查发现，包括River Island和Anthropologie在内的七家主要时尚零售商一直在销售使用真鸵鸟羽毛制成的产品，但却标示为假羽毛。"
+        },
+        {
+          "en": "Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which the birds are farmed and can be subjected to painful feather removal to satisfy growing demand from the fashion industry.",
+          "zh": "活动人士表示，那些希望避免动物虐待的购物者，却在不知不觉中支持着一个养殖鸟类的产业，而这些鸟类可能会被痛苦地拔掉羽毛，以满足时尚产业日益增长的需求。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "6a237e47fa41bdd1",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+      "publishedAt": "2026-12-10T02:00:00.000Z",
+      "sentences": [
+        {
+          "en": "These organizations are applying AI to climate and nature solutions.",
+          "zh": "这些组织正在将人工智能应用于气候和自然解决方案。"
+        },
+        {
+          "en": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+          "zh": "从减少化肥使用到监测红树林，16支亚太地区团队在Google DeepMind演示日上分享了气候和自然工具。"
+        }
+      ]
+    },
+    {
+      "id": "28b6571184edf581",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "publishedAt": "2026-12-10T01:56:53.000Z",
+      "sentences": [
+        {
+          "en": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US.",
+          "zh": "中国展示了无人机群、无人隐形战斗机和机器人士兵，以期缩小与美国的差距。"
+        },
+        {
+          "en": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow.",
+          "zh": "军事实力展示表明，尽管支出远低于美国，但北京正在取得显著的技术进步。从反潜直升机、无人驾驶战斗机和各种尺寸的无人机，到人形作战机器人：本周，中国武装部队的各种强大硬件将在该国最重要的航空展上展出。"
+        },
+        {
+          "en": "The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisation and self-sufficiency.",
+          "zh": "在南方城市珠海举办的这一活动已成为展示中国人民解放军（PLA）日益增强的现代化和自给自足能力的两年一度的盛会。"
+        },
+        {
+          "en": "Dizzying aerial demonstrations and the chance to set foot on amphibious assault ships wow local crowds and reinforce state messaging around national pride and strength.",
+          "zh": "令人眼花缭乱的空中表演和登上两栖攻击舰的机会让当地民众啧啧称奇，并强化了国家关于民族自豪感和国力的宣传。"
+        },
+        {
+          "en": "While analysts caution the show gives little away about the operational capacity of the world’s largest military, it is watched closely for clues on hardware development.",
+          "zh": "虽然分析人士提醒说，这场展览很少透露有关世界最大军队的作战能力的信息，但人们正密切关注其中是否透露了有关武器装备研发的线索。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "7508621543cf5c8e",
+      "sourceId": "github-blog",
+      "category": "open-source",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "sentences": [
+        {
+          "en": "GitHub availability report: November 2026.",
+          "zh": "GitHub 可用性报告：2026 年 11 月。"
+        },
+        {
+          "en": "We continue to share monthly updates on the work behind GitHub's availability and reliability.",
+          "zh": "我们将继续分享有关 GitHub 可用性和可靠性背后工作的每月最新动态。"
+        },
+        {
+          "en": "The short version of November : Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region.",
+          "zh": "11 月的简短版本：现在，github.com 主要在独立可扩展的 Azure 容量上运行，并已开始为来自第二个 Azure 区域的流量提供服务。"
+        },
+        {
+          "en": "Incidents in mid-November and early December showed that we still have to find and remove the new limits that come with new infrastructure.",
+          "zh": "11月中旬和12月初发生的事件表明，我们仍需发现并消除新基础设施带来的新限制。"
+        },
+        {
+          "en": "The biggest milestone came on Saturday, December 5.",
+          "zh": "最大的里程碑出现在12月5日星期六。"
+        },
+        {
+          "en": "We moved six tightly coupled core databases to Azure Central US together, including the ones behind repositories, issues, pull requests, and sign-in.",
+          "zh": "我们将六个紧耦合的核心数据库一起迁移到了Azure美国中部，包括存储库、问题、拉取请求和登录背后的数据库。"
+        },
+        {
+          "en": "We chose a low-traffic weekend window and moved the related background work at the same time.",
+          "zh": "我们选择了流量较低的周末时段，同时进行了相关的后台工作。"
+        },
+        {
+          "en": "The next weekday peak was uneventful.",
+          "zh": "下一个工作日高峰期平稳度过。"
+        },
+        {
+          "en": "With that move, 46 of 51 production MySQL primaries now run in Azure, up from 32 at the start of November.",
+          "zh": "通过这一举措，51个生产MySQL主节点中有46个现已在Azure中运行，而11月初时仅有32个。"
+        },
+        {
+          "en": "Of the remaining five, four will move this month.",
+          "zh": "在剩下的五人中，有四人将于本月搬走。"
+        },
+        {
+          "en": "The last one supports Git storage, and we expect it to move in January.",
+          "zh": "最后一个支持Git存储，我们预计它将在1月份迁移。"
+        },
+        {
+          "en": "Most customer requests now run on that footprint.",
+          "zh": "现在，大多数客户请求都在该足迹上运行。"
+        }
+      ]
+    },
+    {
+      "id": "1a2a92bbf660a1d8",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Raising the bar on quality in Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "publishedAt": "2026-12-09T23:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Raising the bar on quality in Gemini Notebook.",
+          "zh": "提高Gemini Notebook的质量标准。"
+        },
+        {
+          "en": "Learn about the upgrades across Gemini Notebook chat to make complex research sharper, faster, and easier to control",
+          "zh": "了解 Gemini Notebook 聊天功能的升级，让复杂的研究更精准、更快、更易于掌控"
+        }
+      ]
+    },
+    {
+      "id": "24af17d4f6e9c01a",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "sentences": [
+        {
+          "en": "Try your Google AI Ultra plan in eligible coding agents.",
+          "zh": "在符合条件的编码代理中试用您的 Google AI Ultra 方案。"
+        },
+        {
+          "en": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+          "zh": "在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用您的 Google AI Ultra 套餐搭配 Gemini 4。"
+        }
+      ]
+    },
+    {
+      "id": "a09bb12f9ff0c34f",
+      "sourceId": "cloudflare-blog",
+      "category": "security",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "publishedAt": "2026-12-09T20:27:24.000Z",
+      "sentences": [
+        {
+          "en": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed.",
+          "zh": null
+        },
+        {
+          "en": "Every security team is racing to find and fix vulnerabilities before AI-assisted attackers do.",
+          "zh": null
+        },
+        {
+          "en": "In June, before most teams had a playbook for this, we open-sourced security-audit-skill alongside our post on building a vulnerability research harness .",
+          "zh": null
+        },
+        {
+          "en": "It has since become the most-starred security skill on GitHub, with over 80,000 stars, so we thought it was time to repay the love and share a new and improved version.",
+          "zh": null
+        },
+        {
+          "en": "Today we’re releasing that new version open source, built from everything we’ve learned about finding bugs in source code.",
+          "zh": null
+        },
+        {
+          "en": "It doesn’t need access to a special cyber model: we built it to run on whatever modern frontier model you already use.",
+          "zh": null
+        },
+        {
+          "en": "It finds bugs that other open source tools miss, and tries to really come to grips with your codebase.",
+          "zh": null
+        },
+        {
+          "en": "A full audit of a typical service costs about $15 to $100 in model spend, so it’s feasible to do it even on large codebases.",
+          "zh": null
+        },
+        {
+          "en": "In our earlier blog posts, we talked about why a skill doesn’t really cut it, so why are we releasing a skill?",
+          "zh": null
+        },
+        {
+          "en": "Well, it’s not really a skill anymore.",
+          "zh": null
+        },
+        {
+          "en": "It’s kind of a harness pretending to be a skill.",
+          "zh": null
+        },
+        {
+          "en": "It’s much more efficient than the first version, and we’ve been running it at scale on our internal services to find and fix bugs before they become problems.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "ecd6b38b3c564e5b",
+      "sourceId": "github-blog",
+      "category": "science",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "sentences": [
+        {
+          "en": "Creative coding from algoraves to quantum computing.",
+          "zh": "从算法派对到量子计算的创意编程。"
+        },
+        {
+          "en": "In this era of AI, people are creating more than ever, which is awesome.",
+          "zh": "在这个人工智能时代，人们的创造力比以往任何时候都更旺盛，这真是太棒了。"
+        },
+        {
+          "en": "The catch is that so much of it starts to feel the same, with the same patterns and \"AI tells\" we can all spot from a mile away.",
+          "zh": "问题在于，其中有太多内容开始感觉大同小异，有着相同的模式和“AI痕迹”，我们一眼就能看出来。"
+        },
+        {
+          "en": "That is why I felt refreshed when I recently entered a space that oozed authentic creativity: an algorave.",
+          "zh": "这就是为什么我最近走进一个充满纯粹创意的空间时感到神清气爽：一个算法派对。"
+        },
+        {
+          "en": "It was one of the most inspiring live events I've ever been to.",
+          "zh": "这是我参加过的最鼓舞人心的现场活动之一。"
+        },
+        {
+          "en": "At an algorave, artists write code live to make music and visuals, projecting their screens so you can watch every change happen in real time.",
+          "zh": "在算法派对上，艺术家们现场编写代码来创作音乐和视觉效果，并将他们的屏幕投射出来，让您能够实时观看每一个变化。"
+        },
+        {
+          "en": "Most of the time, we think of code as a way to ship a product or build an app.",
+          "zh": "大多数时候，我们认为代码是交付产品或构建应用程序的一种方式。"
+        },
+        {
+          "en": "Watching it turn a room into a dance floor reminded me just how much breadth and depth there is to what you can actually do with code.",
+          "zh": "看着它将一个房间变成舞池，让我想起了代码的真正用途是多么的广泛和深刻。"
+        },
+        {
+          "en": "One of the performers that night was Char Stiles, a computational artist, software developer, and educator.",
+          "zh": "当晚的表演者之一是计算艺术家、软件开发人员和教育工作者Char Stiles。"
+        },
+        {
+          "en": "Cassidy Williams and I sat down with Char on the GitHub Podcast .",
+          "zh": "Cassidy Williams 和我与 Char 一起参加了 GitHub 播客。"
+        },
+        {
+          "en": "We talked about creative coding, how she uses AI, and what it means to keep learning without limiting yourself to one thing.",
+          "zh": "我们聊了创意编程、她如何使用人工智能，以及不把自己局限于一件事物、不断学习意味着什么。"
+        },
+        {
+          "en": "Here are a few things from our conversation that stuck with me.",
+          "zh": "以下是我们谈话中让我印象深刻的几点。"
+        }
+      ]
+    },
+    {
+      "id": "8c408ba7c6bff167",
+      "sourceId": "github-blog",
+      "category": "security",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "publishedAt": "2026-12-09T17:01:50.000Z",
+      "sentences": [
+        {
+          "en": "12 years of the GitHub Security Bug Bounty program.",
+          "zh": "GitHub 安全漏洞奖励计划走过了 12 个年头。"
+        },
+        {
+          "en": "Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more.",
+          "zh": "每年，我们都会通过重点介绍令人印象深刻的发现、背后的研究人员、奖励、社区活动等，来庆祝 GitHub 安全漏洞奖励计划。"
+        },
+        {
+          "en": "This year marks 12 years of the GitHub Security Bug Bounty program , and it was one of our most eventful yet.",
+          "zh": "今年是 GitHub 安全漏洞奖励计划实施的第 12 个年头，也是迄今为止最丰富多彩的一年。"
+        },
+        {
+          "en": "The idea behind the program hasn't changed since we launched it in 2014 : security researchers find and report vulnerabilities through our coordinated disclosure process, and we reward them for the significant effort that goes into uncovering those bugs.",
+          "zh": "自2014年推出该计划以来，其背后的理念从未改变：安全研究人员通过我们的协调披露流程发现并报告漏洞，而我们则对他们为发现这些漏洞所付出的巨大努力给予奖励。"
+        },
+        {
+          "en": "What has changed is the landscape around us.",
+          "zh": "发生变化的是我们周围的景象。"
+        },
+        {
+          "en": "More researchers than ever are hunting on GitHub, AI is reshaping how research gets done, and submission volume continues to climb.",
+          "zh": "比以往任何时候都多的研究人员正在 GitHub 上搜寻，人工智能正在重塑研究的开展方式，提交量持续攀升。"
+        },
+        {
+          "en": "In 2026, we made some big decisions to ensure our program remains worth researchers' time, and we're excited to share how it all played out.",
+          "zh": "2026年，我们做出了一些重大决定，以确保我们的计划仍然值得研究人员投入时间。我们很高兴与大家分享这一切是如何实现的。"
+        },
+        {
+          "en": "2026 highlights Here are some highlights from 2026 (January 1 – November 30): Awarded $967,280 in bounties, already surpassing our 2025 total of $756,278.",
+          "zh": "2026年亮点以下是2026年（1月1日至11月30日）的一些亮点：发放了967,280美元的奖金，已经超过了我们2025年的总额756,278美元。"
+        },
+        {
+          "en": "Surpassed $7.2 million in total rewards through HackerOne since 2016.",
+          "zh": "自2016年以来，通过HackerOne发放的总奖励已超过720万美元。"
+        },
+        {
+          "en": "Received over 4,100 submissions across our public and VIP programs, more than double our total for all of 2025 (+119%), driven in part by the rise of AI-assisted research.",
+          "zh": "在我们的公开和 VIP 项目中收到了超过 4,100 份提交内容，是 2025 年全年总数的两倍多（+119%），部分原因是 AI 辅助研究的兴起。"
+        },
+        {
+          "en": "Paid our highest single reward ever: $100,000 .",
+          "zh": "发放了我们有史以来最高的单笔奖励：100,000美元。"
+        },
+        {
+          "en": "Raised the bar on report quality and shared responsibility.",
+          "zh": "提高了报告质量标准，并分担了责任。"
+        }
+      ]
+    },
+    {
+      "id": "86a1d56e03f9d48a",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Discover 2026’s top movies and shows on Google TV",
+      "url": "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Discover 2026’s top movies and shows on Google TV.",
+          "zh": "在 Google TV 上探索 2026 年的热门电影和节目。"
+        },
+        {
+          "en": "Google TV’s annual recap is here, bringing together the most popular movies, shows, and music from 2026 in one place.",
+          "zh": "Google TV 的年度回顾现已上线，将 2026 年最受欢迎的电影、节目和音乐汇集于一处。"
+        }
+      ]
+    },
+    {
+      "id": "68198ff7b36f8691",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "We’re co-designing an AI research assistant for policymakers.",
+          "zh": "我们正在与政策制定者共同设计一款人工智能研究助理。"
+        },
+        {
+          "en": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
+          "zh": "谷歌正在共同设计Policy Compass，这是一个人工智能助手，旨在帮助南非的政策制定者测试政策草案。"
+        },
+        {
+          "en": "Get the details.",
+          "zh": "獲得詳細資料"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
