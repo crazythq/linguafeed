@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-11",
+  "collectedAt": "2026-12-12T13:47:56.917Z",
+  "items": [
+    {
+      "id": "136ecec649a432d2",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "publishedAt": "2026-12-11T15:59:41.000Z",
+      "sentences": [
+        {
+          "en": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography.",
+          "zh": "提前完成：Cloudflare 如何升级您域名的加密技术。"
+        },
+        {
+          "en": "You’ve probably heard the news about the Internet’s urgent need to migrate to post-quantum (PQ) cryptography.",
+          "zh": "您可能已经听说过互联网迫切需要迁移到后量子（PQ）密码学的消息。"
+        },
+        {
+          "en": "At Cloudflare, we’re working to accelerate the Internet’s PQ migration, so we wanted to share guidance, key actions, and new features we’re adding to protect sites proxied by Cloudflare right now.",
+          "zh": "在 Cloudflare，我们正致力于加速互联网的 PQ 迁移，因此我们希望分享一些指南、关键措施以及我们正在添加的新功能，以立即保护由 Cloudflare 代理的网站。"
+        },
+        {
+          "en": "Before we get into it, here’s the most time-sensitive item: we’re reissuing the Cloudflare-managed certificates on the visitor-to-Cloudflare connection by January 15, 2027, well ahead of the browsers and Windows deadline.",
+          "zh": "在深入探讨之前，先来说说最紧迫的事项：我们将在 2027 年 1 月 15 日之前重新签发访问者与 Cloudflare 连接的 Cloudflare 管理证书，这比浏览器和 Windows 的截止日期要早得多。"
+        },
+        {
+          "en": "If Cloudflare manages your certificate on this connection, there’s nothing you need to do.",
+          "zh": "如果 Cloudflare 管理此连接的证书，您无需执行任何操作。"
+        },
+        {
+          "en": "If you upload your own certificate, you may need to replace it by February 23, 2027; read on for more details.",
+          "zh": "如果您上传了自己的证书，可能需要在 2027 年 2 月 23 日前更换证书；请继续阅读以了解更多详情。"
+        },
+        {
+          "en": "Rapid changes to the Internet’s cryptography Over the last few days, several events have created an urgent need to upgrade the Internet’s cryptography.",
+          "zh": "互联网加密技术的快速变化在过去几天里，多起事件使得升级互联网加密技术变得迫在眉睫。"
+        },
+        {
+          "en": "On December 2, 2026, the US government called on organizations to expeditiously upgrade to post-quantum cryptography (PQC), in response to newly-disclosed mathematical weaknesses in classical cryptography.",
+          "zh": "2026 年 12 月 2 日，美国政府呼吁各组织机构迅速升级到后量子密码 (PQC)，以应对经典密码中新近披露的数学缺陷。"
+        },
+        {
+          "en": "These weaknesses, which were discovered by AI and then disclosed to the U.S. government, can be exploited without a quantum computer.",
+          "zh": "这些漏洞由人工智能发现，随后被披露给美国政府，即使没有量子计算机，也可以被利用。"
+        },
+        {
+          "en": "The math behind PQC does not have the same weaknesses as the math behind classical cryptography, which is why we are immediately transitioning to PQC.",
+          "zh": "PQC 背后的数学原理并不存在经典密码学背后数学原理的弱点，这就是我们立即转向 PQC 的原因。"
+        },
+        {
+          "en": "Several other announcements soon followed: NIST urged organizations to aggressively accelerate their PQ transition We announced Project Quantum Leap and, with eight other technology companies, signed a statement in support of this transition Chrome’s Root Program advised that on March 15, 2027, Chrome will reject any certificate whose chain contains a certificate authority (CA) key that uses the P-256 elliptic curve, which is not PQ Windows Trusted Root Certificate Program advised that Windows will distrust P-256 CA certificates on February 23, 2027, and Edge will do the same on March 15, 2027.",
+          "zh": "随后很快又发布了几项公告：NIST 敦促各组织积极加快其 PQ 过渡我们宣布了“量子飞跃”项目，并与其他八家科技公司签署了一份声明，支持这一过渡Chrome 的根证书计划建议，从 2027 年 3 月 15 日起，Chrome 将拒绝任何证书链中包含使用 P-256 椭圆曲线的证书颁发机构 (CA) 密钥的证书Windows 可信根证书计划建议，Windows 将"
+        },
+        {
+          "en": "We are ready for all of these changes.",
+          "zh": "我们已为所有这些变化做好准备。"
+        }
+      ]
+    },
+    {
+      "id": "35284842b33da97c",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T15:11:21.000Z",
+      "sentences": [
+        {
+          "en": "Children allowed to keep gold jewellery worth €28,000 found in German woods.",
+          "zh": "孩子们被允许保留在德国森林中发现的价值2.8万欧元的黄金首饰。"
+        },
+        {
+          "en": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+          "zh": "5月份，孩子们在两个塑料袋包裹的玻璃罐里发现了这些珠宝。"
+        }
+      ]
+    },
+    {
+      "id": "2facd0b0efac0786",
+      "sourceId": "cloudflare-blog",
+      "category": "open-source",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Open-sourcing Infire: Lessons from building an inference engine in Rust.",
+          "zh": "开源Infire：从使用Rust构建推理引擎中汲取的经验教训。"
+        },
+        {
+          "en": "Last year, we introduced Infire , Cloudflare’s high-performance inference engine.",
+          "zh": "去年，我们推出了 Cloudflare 的高性能推理引擎 Infire。"
+        },
+        {
+          "en": "Like many ambitious projects at Cloudflare, Infire started with a simple problem: AI demand was growing, and so was our need for GPU capacity.",
+          "zh": "与Cloudflare的许多雄心勃勃的项目一样，Infire的起因是一个简单的问题：AI需求正在增长，我们对GPU算力的需求也在增长。"
+        },
+        {
+          "en": "GPUs were expensive then, and they still are.",
+          "zh": "GPU 当时很贵，现在仍然很贵。"
+        },
+        {
+          "en": "Our team was tasked with coming up with ideas to improve efficiency.",
+          "zh": "我们的团队被委以提出提高效率的建议的任务。"
+        },
+        {
+          "en": "Some projects that we’ve already blogged about came out of this: Omni tackled scheduling and colocating models, Unweight tackled weight memory use, and Infire let us experiment with the engine itself.",
+          "zh": "我们已经撰写过博客的一些项目就源于此：Omni解决了调度和协同定位模型的问题，Unweight解决了权重内存使用的问题，而Infire让我们得以对引擎本身进行试验。"
+        },
+        {
+          "en": "The idea behind Infire was simple: higher throughput per GPU could let us serve the same workload with fewer GPUs without sacrificing latency.",
+          "zh": "Infire 背后的理念很简单：每个 GPU 的吞吐量更高，就可以让我们用更少的 GPU 处理同样的工作负载，而不会牺牲延迟。"
+        },
+        {
+          "en": "So we set out on a mission to build the fastest and most efficient inference engine.",
+          "zh": "因此，我们着手开展一项任务，即打造最快、最高效的推理引擎。"
+        },
+        {
+          "en": "While we use a lot of open-source projects, building our own engine in Rust gave us better control over batching, memory use, and CUDA kernels.",
+          "zh": "虽然我们使用了许多开源项目，但使用 Rust 构建自己的引擎使我们能够更好地控制批处理、内存使用和 CUDA 内核。"
+        },
+        {
+          "en": "When we started Infire, we had limited experience with GPUs and inference internals.",
+          "zh": null
+        },
+        {
+          "en": "Building it gave us a deeper understanding of the inference stack.",
+          "zh": null
+        },
+        {
+          "en": "That’s part of how we build great services at Cloudflare: by diving deep into the underlying technologies and learning how best to use them.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "09151f94865f0d71",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "French journalist accused of making up visit to North Korea for new book",
+      "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+      "publishedAt": "2026-12-11T13:29:19.000Z",
+      "sentences": [
+        {
+          "en": "French journalist accused of making up visit to North Korea for new book.",
+          "zh": "法国记者被指控为新书捏造访问朝鲜的经历。"
+        },
+        {
+          "en": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country.",
+          "zh": "安妮-伊莎贝尔·托莱特（Anne-Isabelle Tollet）因参加平壤马拉松的说法而受到质疑，此前有专家对她的行程表示怀疑。这位法国记者因其新书中的说法而受到质疑，该书讲述了她前往朝鲜参加平壤马拉松的经历，但有人称这是虚构的，她实际上并未前往该国。"
+        },
+        {
+          "en": "Anne-Isabelle Tollet, who has worked for the TV news channel France 24, published the book in October, titled North Korea: A Marathon in a Forbidden Land, with the French publishing house Le Cherche Midi.",
+          "zh": "安妮-伊莎贝尔·托莱曾为法国24小时新闻频道工作，她于10月由法国出版社Le Cherche Midi出版了名为《朝鲜：禁地的马拉松》一书。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "4cbea65798a59885",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T12:32:25.000Z",
+      "sentences": [
+        {
+          "en": "Punch, the internet-famous monkey, dies aged one at Japanese zoo.",
+          "zh": "网红猴子“拳头”在日本动物园去世，年仅一岁。"
+        },
+        {
+          "en": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+          "zh": "这只猕猴被发现抱着一只送给它的毛绒玩具，代替它的母亲，此后在网上走红。"
+        }
+      ]
+    },
+    {
+      "id": "da0eafc63e56f27f",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "publishedAt": "2026-12-11T12:00:06.000Z",
+      "sentences": [
+        {
+          "en": "US shipped more than half a billion in cash to Venezuela after Maduro seizure.",
+          "zh": "马杜罗掌权后，美国向委内瑞拉运送了超过5亿现金。"
+        },
+        {
+          "en": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro.",
+          "zh": "据报道，这笔款项是通过飞机运送的，来自委内瑞拉的石油销售收入，当时美国已接管该国的财务管理。在2026年7月至9月期间，美国政府在逮捕委内瑞拉总统尼古拉斯·马杜罗并掌控该国石油收入后，向委内瑞拉中央银行运送了超过5亿美元的现金。"
+        },
+        {
+          "en": "A person familiar with the operation said the cash was shipped on pallets loaded in airplanes.",
+          "zh": "一位熟悉该行动的人士表示，这笔现金是通过装在飞机上的托盘运送的。"
+        },
+        {
+          "en": "The Trump administration has taken over the financial management of virtually all Venezuelan oil sales since the January abduction, though US legislators have questioned the legal basis for the arrangement.",
+          "zh": "自1月绑架事件以来，特朗普政府已接管了几乎所有委内瑞拉石油销售的财务管理，尽管美国立法者对该安排的法律依据提出了质疑。"
+        },
+        {
+          "en": "Earlier this year, 12 House Democrats warned oil companies that “the Trump Administration has not provided Congress or the American public with a full explanation of the legal authority it claims under US or international law to exert control over Venezuelan state property”.",
+          "zh": "今年早些时候，12名众议院民主党议员警告石油公司，“特朗普政府尚未向国会或美国公众充分解释其声称根据美国法律或国际法对委内瑞拉国有财产行使控制权的法律依据”。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "b3cfed40c2152945",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Ukraine: WHO delivers trauma kits amid spike in casualties.",
+          "zh": "乌克兰：世卫组织在伤亡人数激增之际运送创伤急救包。"
+        },
+        {
+          "en": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
+          "zh": "随着俄罗斯对乌克兰平民的袭击急剧增加，联合国世界卫生组织（WHO）于周五开始向主要医疗机构运送1100多套急救手术包，用于在群体伤亡事件中救治伤员。"
+        }
+      ]
+    },
+    {
+      "id": "064ab63be2b67b5e",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council LIVE: Armed violence wreaking havoc in Central Africa.",
+          "zh": "安全理事会直播：武装暴力在中非肆虐。"
+        },
+        {
+          "en": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+          "zh": "联合国安理会周五听取了关于打击上帝抵抗军（LRA）和其他武装团体祸害的最新进展情况，这些武装团体一直在中非地区散布恐怖和无法无天的行为。"
+        }
+      ]
+    },
+    {
+      "id": "cb65f4108a61a1db",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "DR Congo: Ebola cases top 13,000 as fighting hampers response.",
+          "zh": "刚果民主共和国：埃博拉病例超过1.3万例，战斗阻碍了应对工作。"
+        },
+        {
+          "en": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+          "zh": "在刚果民主共和国（刚果（金））东部的一个流离失所者营地附近发生的战斗和炮击正在阻碍遏制埃博拉疫情的努力，该疫情的确诊病例已超过13000例。"
+        }
+      ]
+    },
+    {
+      "id": "a0c75272eb797c7a",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council LIVE: Syria’s fragile progress",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council LIVE: Syria’s fragile progress.",
+          "zh": "安全理事会直播：叙利亚的脆弱进展。"
+        },
+        {
+          "en": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war.",
+          "zh": "在巴沙尔·阿萨德政权经过十多年的战争后垮台两年后，叙利亚仍在为和平、人道主义需求和脆弱的安全局势而苦苦挣扎。"
+        },
+        {
+          "en": "The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+          "zh": "周五下午，安全理事会听取了联合国高级官员的最新通报。"
+        }
+      ]
+    },
+    {
+      "id": "fb2f0cdf528044ba",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack.",
+          "zh": "世界新闻简报：海地暴力升级，X，全球卫生支出不平等性达三位数，联合国人权专家受到攻击。"
+        },
+        {
+          "en": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+          "zh": "联合国人道主义事务协调厅（OCHA）警告称，海地首都太子港及其邻近的卡勒富尔（Carrefour）市镇的武装暴力不断升级，迫使数千人逃离家园，同时使其他人陷入困境，无法获得基本服务。"
+        }
+      ]
+    },
+    {
+      "id": "3f9fdac87208f379",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "‘The world can change’: Children take centre stage as UNICEF turns 80.",
+          "zh": "“世界可以改变”：在联合国儿童基金会成立80周年之际，儿童成为关注的焦点。"
+        },
+        {
+          "en": "Why can some children go to school while others cannot?",
+          "zh": "为什么有些孩子能上学，而另一些孩子却不能？"
+        },
+        {
+          "en": "Why do some children have plenty to eat while others go hungry?",
+          "zh": "为什么有些孩子有充足的食物，而另一些孩子却挨饿？"
+        },
+        {
+          "en": "Why do children have to suffer because of wars they are powerless to stop?",
+          "zh": "为什么孩子们要因为他们无力阻止的战争而受苦？"
+        },
+        {
+          "en": "These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
+          "zh": "这些是联合国儿童基金会执行主任凯瑟琳·拉塞尔从世界各地的儿童那里听到的问题。"
+        }
+      ]
+    },
+    {
+      "id": "b0137051745e4796",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "publishedAt": "2026-12-11T11:48:18.000Z",
+      "sentences": [
+        {
+          "en": "Eritrea condemns UK’s visa ban after clash over migrant returns.",
+          "zh": "厄立特里亚在因移民遣返问题发生争执后谴责英国的签证禁令。"
+        },
+        {
+          "en": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.",
+          "zh": "在厄立特里亚拒绝接收被拒庇护申请人后，英国内政部已禁止所有来自该国的访客入境。厄立特里亚谴责英国暂停向该东非国家的所有国民发放签证的举措。"
+        },
+        {
+          "en": "Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.",
+          "zh": "厄立特里亚新闻部长耶马内·梅斯克尔（Yemane Meskel）周五对法新社表示，该国政府不接受强迫遣返难民。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "1404fd2528955dc1",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T11:40:39.000Z",
+      "sentences": [
+        {
+          "en": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on.",
+          "zh": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡则誓言继续斗争。"
+        },
+        {
+          "en": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+          "zh": "随着以色列新政府在驱逐本雅明·内塔尼亚胡后上台，美国总统邀请加迪·艾森科特访问白宫。"
+        }
+      ]
+    },
+    {
+      "id": "01c7d024d3a43a3e",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+      "publishedAt": "2026-12-11T10:32:12.000Z",
+      "sentences": [
+        {
+          "en": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan.",
+          "zh": "在日本，曾因与毛绒玩具亲密互动而赢得人们喜爱的“打猴子”去世了。"
+        },
+        {
+          "en": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived.",
+          "zh": "动物园称，一只一岁的猕猴本周生病后，在其心爱的猩猩毛绒玩具旁边死亡。据这只猕猴生前居住的日本动物园称，这只与毛绒玩具结下友谊的幼年猕猴已经去世，它与毛绒玩具的友谊曾温暖了世界各地动物爱好者的心。"
+        },
+        {
+          "en": "Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media.",
+          "zh": "动物园在社交媒体上表示，本周生病的1岁日本猕猴Punch于周五在市川市动物园的兽医设施内死亡。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "d7a60624fcb2a4be",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "publishedAt": "2026-12-11T06:23:16.000Z",
+      "sentences": [
+        {
+          "en": "Colombian president says 20 Farc dissidents killed in airstrike on camp.",
+          "zh": "哥伦比亚总统表示，空袭营地造成20名哥伦比亚革命武装力量（FARC）持不同政见者丧生。"
+        },
+        {
+          "en": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel.",
+          "zh": "致命空袭发生在德拉·埃斯普里耶拉声称其直升机遭遇无人机袭击未遂的一天后。哥伦比亚总统阿韦拉多·德拉·埃斯普里耶拉表示，一次“毁灭性”的政府空袭炸死了20名与该国最大贩毒集团合作的Farc持不同政见者。"
+        },
+        {
+          "en": "The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups.",
+          "zh": "该行动被总统称为“敦刻尔克”，针对的是该国西北部的一个海湾帮营地，是德拉·埃斯普里耶拉打击犯罪集团攻势的一部分。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "0c041e829714f0ad",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+          "zh": "Dispatch、REPLACED、OKU以及更多独立游戏将在Googlebooks和更多设备上发布。"
+        },
+        {
+          "en": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves.",
+          "zh": "在Google Play和Googlebook上畅玩《Dispatch》和《REPLACED》等独立游戏热门作品，并享受跨设备存档功能。"
+        },
+        {
+          "en": "Get the details and pre-register today.",
+          "zh": "立即了解详情并进行预登记。"
+        }
+      ]
+    },
+    {
+      "id": "4522dd864b822d3e",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-11T00:42:04.000Z",
+      "sentences": [
+        {
+          "en": "India-Bangladesh water treaty set to expire with no deal in sight.",
+          "zh": "印度-孟加拉国水资源条约即将到期，但双方尚无达成新协议的迹象。"
+        },
+        {
+          "en": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+          "zh": "孟加拉国指责印度拖延续签本周到期的水资源共享条约的谈判。"
+        }
+      ]
+    },
+    {
+      "id": "ef40cdfebef04471",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T23:43:05.000Z",
+      "sentences": [
+        {
+          "en": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef.",
+          "zh": "“我们不需要懦弱的公众人物”：中国名人被敦促谴责纽约厨师遇害事件。"
+        },
+        {
+          "en": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+          "zh": "中国社交媒体用户希望名人能为梁洁裁发声，否则将面临来自中国这个利润丰厚市场的制裁。"
+        }
+      ]
+    },
+    {
+      "id": "7a66fed6405e2037",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more.",
+          "zh": "Fitbit Air 新增了 12 项锻炼、游泳心率跟踪等功能。"
+        },
+        {
+          "en": "Google Fitbit Air adds swim heart rate tracking, 12 new workouts, and improved stats to help track your fitness.",
+          "zh": "Google Fitbit Air 新增了游泳心率跟踪功能、12 项新锻炼和改进的统计数据，帮助您跟踪健身情况。"
+        },
+        {
+          "en": "Get the details.",
+          "zh": "獲得詳細資料"
+        }
+      ]
+    },
+    {
+      "id": "5826dd277e5b5c59",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy50qyqydzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T22:23:13.000Z",
+      "sentences": [
+        {
+          "en": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say.",
+          "zh": "巴基斯坦警方称，冒充曲棍球运动员申请美国签证的男子承认自己从未打过曲棍球。"
+        },
+        {
+          "en": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport.",
+          "zh": "巴基斯坦警方逮捕了六名男子，警方称他们假扮成曲棍球队成员前往美国，但在被发现对这项运动知之甚少后露馅。"
+        }
+      ]
+    },
+    {
+      "id": "21e50d90d7ee5b05",
+      "sourceId": "github-blog",
+      "category": "security",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "publishedAt": "2026-12-10T22:01:44.000Z",
+      "sentences": [
+        {
+          "en": "Update on the May 2026 GitHub security incident.",
+          "zh": "2026 年 5 月 GitHub 安全事件的最新情况。"
+        },
+        {
+          "en": "GitHub is publishing this update of a previously reported May 2026 data exfiltration incident to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats.",
+          "zh": "GitHub 发布此更新，涉及此前报告的 2026 年 5 月数据泄露事件，旨在向客户和广大社区成员清楚说明事件经过、我们从中吸取的教训以及为保护我们的系统免受类似威胁而采取的措施。"
+        },
+        {
+          "en": "We are publishing this update now because we have completed the extensive review of the data copied during the incident and notified affected customers.",
+          "zh": "我们现在发布此最新消息，是因为我们已完成对事件期间被复制的数据的全面审查，并已通知受影响的客户。"
+        },
+        {
+          "en": "Given the size of the data set, we engaged a third-party firm to review it comprehensively, which took time but was essential to understanding what information was exposed and identifying all affected customers.",
+          "zh": "鉴于数据集的规模，我们聘请了一家第三方公司对其进行全面审查，这需要一些时间，但对于了解哪些信息被泄露以及识别所有受影响的客户至关重要。"
+        },
+        {
+          "en": "Our goal is to be factual and transparent about the incident while avoiding speculation beyond the evidence available to us.",
+          "zh": "我们的目标是实事求是、公开透明地处理该事件，同时避免在现有证据之外进行猜测。"
+        },
+        {
+          "en": "Based on our review, we do not expect to identify additional impact.",
+          "zh": "根据我们的审查，我们预计不会发现其他影响。"
+        },
+        {
+          "en": "If that changes, we will notify affected customers directly and update this post.",
+          "zh": "如果情况有变，我们将直接通知受影响的客户，并更新此帖。"
+        },
+        {
+          "en": "Here’s what we know: Summary On May 18, 2026, an attacker stole a GitHub CLI OAuth token from a GitHub employee's laptop through a malicious release of a widely used third-party Visual Studio Code extension, Nx Console (nrwl.angular-console v18.95.0).",
+          "zh": "以下是我们所知的信息：摘要2026年5月18日，攻击者通过恶意发布一款广泛使用的第三方Visual Studio Code扩展程序Nx Console（nrwl.angular-console v18.95.0），从一名GitHub员工的笔记本电脑上窃取了一个GitHub CLI OAuth令牌。"
+        },
+        {
+          "en": "Using that token, and credentials obtained with it, the attacker copied approximately 4,300 GitHub-internal repositories (updated from the approximately 3,800 we reported in May, following further forensic analysis) and ran unauthorized GitHub Actions workflows in 11 internal repositories to extract the secrets available to those workflows.",
+          "zh": "攻击者使用该令牌以及通过该令牌获得的凭据，复制了大约 4,300 个 GitHub 内部存储库（在进一步的取证分析后，从我们 5 月份报告的大约 3,800 个更新而来），并在 11 个内部存储库中运行了未经授权的 GitHub Actions 工作流，以提取这些工作流可用的密钥。"
+        },
+        {
+          "en": "The activity was assessed as limited to the exfiltration of GitHub-internal repositories and querying our internal GitHub API and Slack workspace for secrets.",
+          "zh": "经评估，该活动仅限于窃取 GitHub 内部仓库，以及查询我们的内部 GitHub API 和 Slack 工作区以获取密钥。"
+        },
+        {
+          "en": "No data hosted within customer enterprises, organizations, or repositories was impacted.",
+          "zh": "托管在客户企业、组织或存储库中的数据均未受到影响。"
+        },
+        {
+          "en": "Further, the investigation found no evidence that the attacker accessed customer enterprises, organizations, or repositories, or the data stored in them.",
+          "zh": "此外，调查未发现有证据表明攻击者访问了客户的企业、组织或代码仓库，或其中存储的数据。"
+        }
+      ]
+    },
+    {
+      "id": "0f3cefb3748ab584",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T21:05:53.000Z",
+      "sentences": [
+        {
+          "en": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed.",
+          "zh": "戴安娜王妃价值580万美元的“复仇连衣裙”买家身份揭晓。"
+        },
+        {
+          "en": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+          "zh": "买家计划在明年夏天于巴黎举办的展览中展出戴安娜王妃于1994年穿过的这件标志性连衣裙。"
+        }
+      ]
+    },
+    {
+      "id": "80b47c859ce7f159",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+      "publishedAt": "2026-12-10T20:13:00.000Z",
+      "sentences": [
+        {
+          "en": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed.",
+          "zh": "戴安娜王妃的“复仇连衣裙”以580万美元的价格在拍卖会上售出，买家身份已揭晓。"
+        },
+        {
+          "en": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile.",
+          "zh": "“我知道我买的是什么。”智利圣地亚哥时尚博物馆Museo de la Moda的馆长如是说。该馆以580万美元（约合440万英镑）的价格购得了威尔士王妃戴安娜所穿的“复仇连衣裙”。"
+        },
+        {
+          "en": "The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the Musée des Arts Décoratifs in Paris on its upcoming “Diana: The Power of Fashion” exhibition.",
+          "zh": "《卫报》从时尚博物馆（Museo de la Moda）处证实，该馆于周三购得了这件服装。此前，《第六页》（Page Six）报道称，该馆出于两个原因购入这件服装：将其纳入永久收藏，以及作为与巴黎装饰艺术博物馆（Musée des Arts Décoratifs）合作的一部分，用于即将举办的“戴安娜：时尚的力量”（Diana: The Power of Fashion）展览。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "e173c0ae26611c45",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+      "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+      "publishedAt": "2026-12-10T20:12:34.000Z",
+      "sentences": [
+        {
+          "en": "Canada launches first foreign spy agency ‘to determine own destiny’.",
+          "zh": "加拿大成立首个对外情报机构，以“掌控自己的命运”。"
+        },
+        {
+          "en": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.",
+          "zh": "卡尼表示，这个相当于英国军情六处的机构将意味着“更大的战略自主性”，在数十年来一直依赖美国之后，加拿大将在地缘政治联盟破裂之际成立其首个对外情报机构，并承诺利用其新权力“决定自己的命运”。"
+        },
+        {
+          "en": "Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service.",
+          "zh": "周四，总理马克·卡尼（Mark Carney）在宣布该计划时表示，加拿大是七国集团中唯一一个没有自己对外情报机构的工业化民主国家。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "e3cbb0a81d1ae18c",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-10T18:01:01.000Z",
+      "sentences": [
+        {
+          "en": "Canada has been quietly building its first ever foreign spy service, Carney says.",
+          "zh": "卡尼表示，加拿大一直在悄然建立其有史以来的第一支外国间谍队伍。"
+        },
+        {
+          "en": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+          "zh": "加拿大是七国集团中唯一一个没有像中央情报局或军情六处这样的专门对外情报机构的国家，一直依赖从盟友那里收集的情报。"
+        }
+      ]
+    },
+    {
+      "id": "4d5c747c08844f01",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Get more done in Chrome with 3 updates to skills",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Get more done in Chrome with 3 updates to skills.",
+          "zh": "通过 3 项技能更新，在 Chrome 中完成更多工作。"
+        },
+        {
+          "en": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
+          "zh": "现在，您可以与 Gemini 对话来构建技能，添加自己的文件，并让 Gemini 为您应用合适的技能。"
+        }
+      ]
+    },
+    {
+      "id": "329c0f9852a1a2d9",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+      "publishedAt": "2026-12-10T17:42:51.000Z",
+      "sentences": [
+        {
+          "en": "Home Office bans all Eritreans from visiting UK in unprecedented move.",
+          "zh": "英国内政部采取前所未有的举措，禁止所有厄立特里亚人入境英国。"
+        },
+        {
+          "en": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea?",
+          "zh": "此决定是在厄立特里亚政府拒绝接收罪犯和被拒庇护申请人之后作出的。请告诉我们：您是否受到英国禁止厄立特里亚人入境的影响？"
+        },
+        {
+          "en": "All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations.",
+          "zh": "英国政府采取了一项前所未有的措施，禁止所有厄立特里亚人入境英国，这引起了难民和人权组织的关切。"
+        },
+        {
+          "en": "The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.",
+          "zh": "英国内政部表示，这是首次对整个国家暂停签证发放，此前厄立特里亚政府拒绝接收犯罪分子以及庇护申请被驳回的人员。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "fb9e95f2c6a9231e",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "UCP checkout expands across Google and more platforms",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "UCP checkout expands across Google and more platforms.",
+          "zh": "UCP 结算功能已扩展至 Google 和更多平台。"
+        },
+        {
+          "en": "Discover how the Universal Commerce Protocol (UCP) brings frictionless direct checkout to YouTube Ads, Shopify, BigCommerce, and more.",
+          "zh": "了解通用商务协议 (UCP) 如何为 YouTube 广告、Shopify、BigCommerce 等平台带来顺畅的直接结账体验。"
+        }
+      ]
+    },
+    {
+      "id": "7ece8811cec0e5df",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "New updates to SynthID Detector.",
+          "zh": "SynthID 检测器的最新更新。"
+        },
+        {
+          "en": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+          "zh": "Google 更新了 SynthID 检测器，以检查 C2PA 内容凭证，并推出了 Verify AI API。"
+        },
+        {
+          "en": "See what's new.",
+          "zh": "查看最新信息"
+        }
+      ]
+    },
+    {
+      "id": "da98d010a0f8efcc",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Search Live adds new visual responses for your voice conversations.",
+          "zh": "Search Live 为您的语音对话增加了新的视觉反馈。"
+        },
+        {
+          "en": "Google Search Live now delivers visual responses to support voice conversations.",
+          "zh": "Google Search Live 现在提供可视化回复，以支持语音对话。"
+        },
+        {
+          "en": "Get the details.",
+          "zh": "獲得詳細資料"
+        }
+      ]
+    },
+    {
+      "id": "cb97825bf01ead38",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Accurate, robust transcription for real-world audio.",
+          "zh": "为真实世界的音频提供准确、稳健的转录。"
+        },
+        {
+          "en": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+          "zh": "Gemini Transcribe 1 和 Live 1 提供更高精度的语音代理流式传输、8 小时批量转录和 1,000 个术语的偏向性。"
+        }
+      ]
+    },
+    {
+      "id": "ebabe5b2d0a706bd",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Hand off more to-dos with new connected apps in Gemini.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Hand off more to-dos with new connected apps in Gemini.",
+          "zh": "使用 Gemini 中的全新关联应用，将更多待办事项移交给 AI。"
+        },
+        {
+          "en": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done.",
+          "zh": "迄今为止，我们在Gemini中推出了70多款互联应用，让您更轻松地摆脱繁琐工作，提高工作效率。"
+        },
+        {
+          "en": "Instead of switching between different apps, you c…",
+          "zh": "您无需在不同的应用程序之间切换，而是可以……"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
