@@ -1,0 +1,1001 @@
+{
+  "date": "2026-12-15",
+  "collectedAt": "2026-12-15T18:29:43.589Z",
+  "items": [
+    {
+      "id": "b85dddf0aabaca84",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "More than 50 injured in explosion at concert in Colombia",
+      "url": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
+      "publishedAt": "2026-12-15T15:53:26.000Z",
+      "sentences": [
+        {
+          "en": "More than 50 injured in explosion at concert in Colombia.",
+          "zh": "哥伦比亚音乐会爆炸事件造成50多人受伤。"
+        },
+        {
+          "en": "The attack comes amid a surge in fighting between armed groups and Colombia’s new right-wing government.",
+          "zh": "此次袭击正值武装组织与哥伦比亚新上台的右翼政府之间的战斗升级之际。"
+        }
+      ]
+    },
+    {
+      "id": "817212135818e4fe",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
+      "url": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
+      "publishedAt": "2026-12-15T15:37:36.000Z",
+      "sentences": [
+        {
+          "en": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims.",
+          "zh": "佛罗里达州对美国伊斯兰关系委员会（CAIR）的打击可能对美国穆斯林以外的人群产生影响。"
+        },
+        {
+          "en": "Civil rights group forced to shut down in Florida after 'terrorism' designation, impact may not be limited to Muslims.",
+          "zh": "佛罗里达州的一个民权团体在被列为“恐怖主义”组织后被迫关闭，其影响可能并不仅限于穆斯林。"
+        }
+      ]
+    },
+    {
+      "id": "fbdc2920f95cbbd9",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "Woman and child narrowly escape oncoming train in Australia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
+      "publishedAt": "2026-12-15T15:24:36.000Z",
+      "sentences": [
+        {
+          "en": "Woman and child narrowly escape oncoming train in Australia.",
+          "zh": "澳大利亚一名妇女和一名儿童险些被迎面驶来的火车撞到。"
+        },
+        {
+          "en": "A woman and child narrowly escaped being struck by a train after running across railway tracks at a station.",
+          "zh": "一名妇女和一名儿童在车站穿过铁轨后，侥幸躲过了被火车撞击的危险。"
+        }
+      ]
+    },
+    {
+      "id": "593e9543d54f191d",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "Israeli FM tells EU settler violence should be stopped",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
+      "publishedAt": "2026-12-15T15:06:34.000Z",
+      "sentences": [
+        {
+          "en": "Israeli FM tells EU settler violence should be stopped.",
+          "zh": "以色列外长敦促欧盟制止定居者暴力行为。"
+        },
+        {
+          "en": "Israel’s foreign minister said that the outgoing government “did not do enough to eradicate” settler violence.",
+          "zh": "以色列外交部长表示，即将卸任的政府“没有采取足够措施来根除”定居者的暴力行为。"
+        }
+      ]
+    },
+    {
+      "id": "ccd9de0d49ebcbc9",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
+      "publishedAt": "2026-12-15T15:02:43.000Z",
+      "sentences": [
+        {
+          "en": "Gaza’s conjoined newborn twins need urgent evacuation.",
+          "zh": "加沙的连体新生儿双胞胎急需疏散。"
+        },
+        {
+          "en": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+          "zh": "加沙地带的新生连体双胞胎迫切需要疏散，以便接受该地区无法提供的复杂手术。"
+        }
+      ]
+    },
+    {
+      "id": "c8f6833d3398dca6",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "When does a hate crime become terrorism?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss",
+      "publishedAt": "2026-12-15T15:00:23.000Z",
+      "sentences": [
+        {
+          "en": "When does a hate crime become terrorism?.",
+          "zh": "仇恨犯罪何时会演变为恐怖主义？"
+        },
+        {
+          "en": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism, and why does it matter?",
+          "zh": "在密尔沃基发生致命枪击事件后，美国如何区分仇恨犯罪与恐怖主义，以及为什么这很重要？"
+        }
+      ]
+    },
+    {
+      "id": "3681d10be0013ba1",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "sentences": [
+        {
+          "en": "How scientists really use AI, according to new data.",
+          "zh": "根据最新数据，科学家们是如何真正使用人工智能的。"
+        },
+        {
+          "en": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+          "zh": "Google、Google DeepMind和麻省理工学院FutureTech的新研究表明，科学家如何利用人工智能来节省时间并回答新问题。"
+        }
+      ]
+    },
+    {
+      "id": "a7f7285b596c8464",
+      "sourceId": "al-jazeera",
+      "category": "ai",
+      "title": "UN report warns of AI safety risk to children’s safety",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
+      "publishedAt": "2026-12-15T14:21:34.000Z",
+      "sentences": [
+        {
+          "en": "UN report warns of AI safety risk to children’s safety.",
+          "zh": "联合国报告警告称，人工智能对儿童安全构成风险。"
+        },
+        {
+          "en": "A new UN report identifies 10 areas in which artificial intelligence could harm children.",
+          "zh": "一份新的联合国报告指出了人工智能可能对儿童造成伤害的10个方面。"
+        }
+      ]
+    },
+    {
+      "id": "7a321986c26610a8",
+      "sourceId": "al-jazeera",
+      "category": "world",
+      "title": "From Cold War to Star Wars: Is space the next battlefield?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss",
+      "publishedAt": "2026-12-15T14:13:30.000Z",
+      "sentences": [
+        {
+          "en": "From Cold War to Star Wars: Is space the next battlefield?.",
+          "zh": "从冷战到星球大战：太空会成为下一个战场吗？"
+        },
+        {
+          "en": "Al Jazeera’s Ahmed Ghoneim explores the space race and if outer space will be the new battlefield.",
+          "zh": "半岛电视台的艾哈迈德·戈内姆探讨了太空竞赛，以及外太空是否会成为新的战场。"
+        }
+      ]
+    },
+    {
+      "id": "1071d16e68812da3",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
+      "publishedAt": "2026-12-15T14:00:05.000Z",
+      "sentences": [
+        {
+          "en": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix.",
+          "zh": "悉尼一位父亲与婴儿和其他五名陌生人一同下葬，墓园表示，由于弄错墓穴，此事将难以纠正。"
+        },
+        {
+          "en": "Exclusive : Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot Get our breaking news email , free app or daily news podcast A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia’s destitute burial system.",
+          "zh": "独家报道：杰弗里·维克多·斯金纳（Geoffrey Victor Skinner）的女儿希望将父亲的遗体挖出，与儿子一同安葬在家族墓地。订阅我们的突发新闻电子邮件、免费应用程序或每日新闻播客。一位悉尼父亲被误埋在一座无名墓中，与包括一名夭折婴儿在内的六名陌生人同穴，这让其悲痛欲绝的家人强烈要求对澳大利亚的贫困者安葬制度进行紧急改革。"
+        },
+        {
+          "en": "Geoffrey Victor Skinner, 72, died of pancreatic cancer in 2018.",
+          "zh": "杰弗里·维克多·斯金纳（Geoffrey Victor Skinner）于2018年因胰腺癌去世，享年72岁。"
+        },
+        {
+          "en": "He was deemed a “person without means” – someone too poor to afford their own funeral.",
+          "zh": "他被视为“无力支付者”——穷到连自己的葬礼都负担不起的人。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "a5e2a2ff23ca9d23",
+      "sourceId": "guardian-world",
+      "category": "ai",
+      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
+      "publishedAt": "2026-12-15T14:00:03.000Z",
+      "sentences": [
+        {
+          "en": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics.",
+          "zh": "《卫报》Essential民意调查：澳大利亚人对2026年持悲观态度，超过一半的人担心人工智能和基本生活开销。"
+        },
+        {
+          "en": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.",
+          "zh": "创纪录的受访者认为国家正走向错误的方向——但对工党来说有一个好消息。订阅我们的突发新闻电子邮件、免费应用程序或每日新闻播客。澳大利亚人在2026年底感到沮丧、愤怒和对来年悲观，据《卫报》Essential民意调查显示，创纪录的受访者认为国家正走向错误的方向，60%的受访者担心负担不起基本的生活必需品。"
+        },
+        {
+          "en": "Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again.",
+          "zh": "安东尼·阿尔巴尼斯的个人支持率仍处于历史低点，近一半的选民表示，今年比他们预期的要差，他们预计2027年还会更糟。"
+        },
+        {
+          "en": "But in a rare silver lining for Labor, the vast majority of Australians want house prices to keep falling or level out, with only a slim minority wanting property to increase again.",
+          "zh": "但对于工党来说，有一个罕见的利好消息，那就是绝大多数澳大利亚人希望房价继续下跌或持平，只有极少数人希望房价再次上涨。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "e9a5713e0104f9e5",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "We’re supporting Georgia’s working forests and building with local timber.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "We’re supporting Georgia’s working forests and building with local timber.",
+          "zh": null
+        },
+        {
+          "en": "Google is supporting Georgia forests and building data center offices with local mass timber.",
+          "zh": null
+        },
+        {
+          "en": "Find out how this aids local landowners.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "c5aed2515ead2fc7",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "3 things we learned from 60 million AI interactions.",
+          "zh": "我们从6000万次人工智能互动中汲取的3大经验。"
+        },
+        {
+          "en": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work.",
+          "zh": null
+        },
+        {
+          "en": "Here’s what else our latest ATLAS data shows.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "5f52f89fe7ecbf41",
+      "sourceId": "guardian-world",
+      "category": "security",
+      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+      "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+      "publishedAt": "2026-12-15T13:59:12.000Z",
+      "sentences": [
+        {
+          "en": "Nearly 300 killed in security operation against Haitian gangs in Carrefour.",
+          "zh": "在卡勒富针对海地帮派的安全行动中，近300人丧生。"
+        },
+        {
+          "en": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely to be higher.",
+          "zh": "联合国人权事务负责人表示，这一伤亡数字引发了人们对海地警察和萨尔瓦多士兵参与的行动行为的质疑。联合国表示，12月2日至10日期间，在海地卡勒富针对犯罪团伙的安全行动中，据记录有近300人被杀，并补充说，实际数字可能更高。"
+        },
+        {
+          "en": "The UN human rights chief, Volker Türk, said the soaring toll raised questions about “the manner in which these operations were conducted”.",
+          "zh": "联合国人权事务高级专员沃尔克·蒂尔克表示，不断攀升的死亡人数引发了人们对“这些行动的实施方式”的质疑。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "f85bc77fae3856f3",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+      "publishedAt": "2026-12-15T13:58:16.000Z",
+      "sentences": [
+        {
+          "en": "Rescuers in India race to reach dozens trapped underground after mine blast.",
+          "zh": "印度救援人员争分夺秒，营救数十名被困于矿井爆炸后的地下人员。"
+        },
+        {
+          "en": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+          "zh": "周日晚发生的爆炸摧毁了该邦库尔蒂地区靠近阿桑索尔市的矿井。"
+        },
+        {
+          "en": "(Image credit: AP Photo)",
+          "zh": "（图片来源：美联社）"
+        }
+      ]
+    },
+    {
+      "id": "23a32592a022a1c8",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+      "publishedAt": "2026-12-15T13:52:00.000Z",
+      "sentences": [
+        {
+          "en": "Venezuela announces presidential pardon for over 1,000 political prisoners.",
+          "zh": "委内瑞拉宣布对1000多名政治犯实行总统赦免。"
+        },
+        {
+          "en": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.",
+          "zh": "临时领导人德尔西·罗德里格斯表示，大赦涉及“约1200人”，而马可·鲁比奥则对委内瑞拉临时总统宣布赦免1000多名政治犯表示欢迎。"
+        },
+        {
+          "en": "The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.",
+          "zh": "代理领导人两周前曾承诺赦免，并于周一晚间宣布即将开始释放囚犯。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "5d29bf062db57d11",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
+      "publishedAt": "2026-12-15T13:01:08.000Z",
+      "sentences": [
+        {
+          "en": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows.",
+          "zh": "数据显示，随着经济衰退的加速，珀斯和布里斯班的房价暴跌幅度超过了澳大利亚全国的跌幅。"
+        },
+        {
+          "en": "Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes Get our breaking news email , free app or daily news podcast Perth and Brisbane’s house price declines have overtaken Sydney’s as Australia’s housing downturn accelerates towards the end of the year.",
+          "zh": "Cotality的分析显示，2025年增长最快的首府城市受利率上调和房地产税变化共同影响最大。订阅我们的突发新闻电子邮件、免费应用程序或每日新闻播客。随着澳大利亚房地产市场下行趋势在年底加速，珀斯和布里斯班的房价跌幅已超过悉尼。"
+        },
+        {
+          "en": "The smaller capital cities, which recorded the fastest upswings in 2025, are now on track for the most severe corrections as home sales slip, property data business Cotality reported on Wednesday.",
+          "zh": "房地产数据公司Cotality周三报告称，2025年房价涨幅最快的较小省会城市，目前正面临最严峻的房价回调，原因是房屋销售下滑。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "765319ab7a216516",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T12:51:18.000Z",
+      "sentences": [
+        {
+          "en": "Three people injured after planes clip tails at JFK airport in New York.",
+          "zh": "纽约肯尼迪机场两架飞机尾翼相撞，造成三人受伤。"
+        },
+        {
+          "en": "Authorities say three people received minor injuries and that the airport is running as normal.",
+          "zh": "当局表示，有三人受轻伤，机场运行正常。"
+        }
+      ]
+    },
+    {
+      "id": "da3dbd5e7f9f000b",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "publishedAt": "2026-12-15T12:31:01.000Z",
+      "sentences": [
+        {
+          "en": "G20 begins with notable absences.",
+          "zh": "G20峰会开幕，多位重要人士缺席。"
+        },
+        {
+          "en": "And, teen to be charged as adult in Liang killing.",
+          "zh": "此外，在梁某被杀一案中，一名青少年将被作为成年人起诉。"
+        },
+        {
+          "en": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics.",
+          "zh": "在种族政治争端发生后，特朗普禁止南非总统西里尔·拉马福萨参加峰会。"
+        },
+        {
+          "en": "And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+          "zh": "此外，一名17岁少年因对梁杰才实施致命袭击而被控二级谋杀罪。"
+        },
+        {
+          "en": "(Image credit: Ludovic Marin)",
+          "zh": "（图片来源：Ludovic Marin）"
+        }
+      ]
+    },
+    {
+      "id": "41b93b574cd2e2a2",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Child homicide rates in Latin America and Caribbean triple global average",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Child homicide rates in Latin America and Caribbean triple global average.",
+          "zh": "拉丁美洲和加勒比地区的儿童凶杀率是全球平均水平的三倍。"
+        },
+        {
+          "en": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+          "zh": "联合国儿童基金会（UNICEF）周二发布的一份警示报告称，由于武装暴力在该地区摧毁了年轻人的生命，拉丁美洲和加勒比地区的儿童和青少年凶杀率是全球平均水平的三倍多。"
+        }
+      ]
+    },
+    {
+      "id": "73df3d77721bfb49",
+      "sourceId": "un-news",
+      "category": "ai",
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi.",
+          "zh": "联合国秘书长在内罗毕举行的全球互联网论坛开幕式上警告称，人工智能的发展速度正在超越监管规则。"
+        },
+        {
+          "en": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
+          "zh": "本周，在人工智能（AI）带来的希望与威胁之间，互联网的建设者和管理者，以及生活持续受到互联网影响的人们，齐聚肯尼亚首都，共同致力于打造一个具有韧性的全球数字未来。"
+        }
+      ]
+    },
+    {
+      "id": "621b8cdb9aee7b57",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council LIVE: ‘Libya must not become an arena for external conflict’.",
+          "zh": "安全理事会直播：“利比亚绝不能成为外部冲突的角斗场”。"
+        },
+        {
+          "en": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years.",
+          "zh": "利比亚长期停滞的选举进程于8月重启，当时对立的各方在联合国斡旋下签署了一项协议，商定在两年内由一个统一政府举行总统和议会选举。"
+        },
+        {
+          "en": "The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on.",
+          "zh": "该国的议会事实上的上议院——国家高级委员会——最初拒绝了该协议，但周二在纽约的大使们获悉，该委员会现已有超过半数成员签署了该协议。"
+        },
+        {
+          "en": "Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
+          "zh": "与此同时，不安全、走私和价格飙升正在激起公众的愤怒。"
+        }
+      ]
+    },
+    {
+      "id": "3b85852b8c1b3c11",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:32:52.000Z",
+      "sentences": [
+        {
+          "en": "South Africa's top court strikes down rape law in landmark ruling on consent.",
+          "zh": "南非最高法院在关于同意的里程碑式裁决中推翻了强奸法。"
+        },
+        {
+          "en": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+          "zh": "这项具有里程碑意义的裁决堵住了法律漏洞，该漏洞导致一些性暴力幸存者无法伸张正义。"
+        }
+      ]
+    },
+    {
+      "id": "9a5aaed08a2eab96",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:29:12.000Z",
+      "sentences": [
+        {
+          "en": "Top court asks for Air India crash report to be submitted confidentially.",
+          "zh": "最高法院要求以保密方式提交印度航空公司坠机事故报告。"
+        },
+        {
+          "en": "Global standards on aircraft accident investigations require countries to make reports public.",
+          "zh": "关于飞机事故调查的全球标准要求各国公开报告。"
+        }
+      ]
+    },
+    {
+      "id": "376a2a301006b058",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:21:45.000Z",
+      "sentences": [
+        {
+          "en": "Venezuela pardons more than 1,000 people detained over political protests.",
+          "zh": "委内瑞拉赦免了1000多名因参与政治抗议而被拘留的人。"
+        },
+        {
+          "en": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+          "zh": "一个维权团体证实，在法令颁布后的几个小时内，有141多名政治犯获释。"
+        }
+      ]
+    },
+    {
+      "id": "45df3661d0cdbadd",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "publishedAt": "2026-12-15T11:11:00.000Z",
+      "sentences": [
+        {
+          "en": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny.",
+          "zh": "Nvidia的合作伙伴Super Micro在芯片走私审查之际加大了游说力度。"
+        },
+        {
+          "en": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C.",
+          "zh": "今年，随着华盛顿对先进的英伟达AI芯片的流通情况进行严密审查，服务器制造商超微电脑（Super Micro）大幅增加了其在华盛顿特区的"
+        },
+        {
+          "en": "lobbying, hiring top firms to weigh in on export controls.",
+          "zh": "游说，聘请顶级律师事务所就出口管制发表意见。"
+        },
+        {
+          "en": "(Image credit: David Paul Morris/Bloomberg via Getty Images)",
+          "zh": "（图片来源：David Paul Morris/Bloomberg via Getty Images）"
+        }
+      ]
+    },
+    {
+      "id": "88a3143ff244468b",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:08:09.000Z",
+      "sentences": [
+        {
+          "en": "US star Dionne Warwick, 86, announces retirement from performing.",
+          "zh": "86岁的美国明星戴安娜·罗斯宣布退出演出。"
+        },
+        {
+          "en": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+          "zh": "沃里克在社交媒体上写道，在经历了近66年的职业生涯后，她的双脚“有点累了”。"
+        }
+      ]
+    },
+    {
+      "id": "c126289503879ec7",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T11:00:17.000Z",
+      "sentences": [
+        {
+          "en": "Oklahoma town reels after police force quits following violent traffic stop.",
+          "zh": "俄克拉荷马州小镇在暴力拦车事件后，因警察集体辞职而陷入混乱。"
+        },
+        {
+          "en": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+          "zh": "一名警察对一名70岁的老妇人使用了电击枪，引发了轩然大波，导致多项活动被取消。"
+        }
+      ]
+    },
+    {
+      "id": "d177aaf9f4383fda",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T10:24:52.000Z",
+      "sentences": [
+        {
+          "en": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20.",
+          "zh": "在普京在G20峰会上发表讲话后，特朗普表示，要结束乌克兰战争，“需要双方共同努力”。"
+        },
+        {
+          "en": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+          "zh": "在迈阿密举行的G20峰会上，美国总统对欧洲领导人批评俄罗斯总统弗拉基米尔·普京的言论进行了反驳。"
+        }
+      ]
+    },
+    {
+      "id": "998d6a05c3b6c97b",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "publishedAt": "2026-12-15T10:16:20.000Z",
+      "sentences": [
+        {
+          "en": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine.",
+          "zh": "普京在视频讲话中向G20表示，俄罗斯愿意与乌克兰和平相处。"
+        },
+        {
+          "en": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+          "zh": "普京在二十国集团峰会上发表罕见的视频讲话，以及欧洲领导人的强烈抗议，凸显了这位俄罗斯领导人无视国际社会要求其停止乌克兰战事的压力。"
+        },
+        {
+          "en": "(Image credit: Julia Demaree Nikhinson)",
+          "zh": "（图片来源：Julia Demaree Nikhinson）"
+        }
+      ]
+    },
+    {
+      "id": "fd5dc84346bc412d",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "How Indiana businesses got Republicans and Democrats to tackle hospital prices.",
+          "zh": "印第安纳州的企业如何让共和党人和民主党人共同应对医院价格问题。"
+        },
+        {
+          "en": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
+          "zh": "在苦于医疗保健成本的商界领袖的推动下，印第安纳州颁布了一项法律，该法律威胁要取消不符合该州规定的价格限制的大型医院系统的免税地位。"
+        },
+        {
+          "en": "(Image credit: Hannah Norman)",
+          "zh": "（图片来源：Hannah Norman）"
+        }
+      ]
+    },
+    {
+      "id": "5366234c9b6caf8b",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company.",
+          "zh": "“非常偶然”：特朗普的Truth Social公司正在与一家核聚变公司合并。"
+        },
+        {
+          "en": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies.",
+          "zh": "运营Truth Social的Trump Media正在与一家名为TAE Technologies的核聚变公司合并。"
+        },
+        {
+          "en": "It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
+          "zh": "在华尔街或核聚变领域，似乎很少有人能理解这一点。"
+        },
+        {
+          "en": "(Image credit: Kevin Dietsch)",
+          "zh": "（图片来源：Kevin Dietsch）"
+        }
+      ]
+    },
+    {
+      "id": "b5383421dbc12765",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "publishedAt": "2026-12-15T09:30:15.000Z",
+      "sentences": [
+        {
+          "en": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores.",
+          "zh": "网络攻击导致澳大利亚Woolworths连锁超市的货架空空如也，并使线上购物陷入停顿。"
+        },
+        {
+          "en": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
+          "zh": "在网络攻击导致顾客数据泄露并扰乱物流之后，澳大利亚购物者在一些Woolworths门店面临着货架空空的情况。"
+        },
+        {
+          "en": "The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars (Image credit: Mark Baker)",
+          "zh": "该公司为遏制数据泄露而作出的努力迫使其暂停在线购物业务，扰乱了向超市的食品配送，并造成数千万美元的损失（图片来源：Mark Baker）"
+        }
+      ]
+    },
+    {
+      "id": "3cef46d27fe99c8e",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
+      "publishedAt": "2026-12-15T09:08:35.000Z",
+      "sentences": [
+        {
+          "en": "Morning news brief.",
+          "zh": "晨间新闻简报。"
+        },
+        {
+          "en": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.",
+          "zh": "特朗普将于G20峰会第二天与中国国家主席习近平会晤，法官驳回了针对前联邦调查局局长科米提起的诉讼，最高法院维持了要求在公立学校展示十诫的法律。"
+        }
+      ]
+    },
+    {
+      "id": "04f749c4cfbb9f82",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-15T08:47:52.000Z",
+      "sentences": [
+        {
+          "en": "What's at stake as Trump and Xi meet for the fourth time this year?.",
+          "zh": "特朗普和习近平今年第四次会晤，有哪些利害关系？"
+        },
+        {
+          "en": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+          "zh": "随着他们准备在今年第四次也是最后一次会晤，他们的关系正面临着多重障碍。"
+        }
+      ]
+    },
+    {
+      "id": "a591c79fa47d340a",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+      "publishedAt": "2026-12-15T05:00:12.000Z",
+      "sentences": [
+        {
+          "en": "Survivors struggle to find help as sexual violence surges in DRC, doctors report.",
+          "zh": "医生报告称，随着刚果民主共和国性暴力事件激增，幸存者们正艰难地寻求帮助。"
+        },
+        {
+          "en": "Mass rapes rising in DR Congo, with over 90,000 cases in 2025, and clinics targeted, says Physicians for Human Rights The soldiers, rifles slung over their shoulders, appeared suddenly as Adele was planting beans in the fields alongside four women.",
+          "zh": "人权医师协会表示，刚果民主共和国的群体强奸案件数量正在上升，2023年有超过9万起案件，诊所也成为袭击目标。当阿黛尔（Adele）和四名妇女在田里种豆子时，一群士兵突然出现，他们肩上扛着步枪。"
+        },
+        {
+          "en": "They pushed and herded them into the woods, shooting dead one of Adele’s friends who refused to walk any further.",
+          "zh": "他们将这些人推搡着赶进树林，并开枪打死了阿黛尔的一位朋友，因为他拒绝再往前走。"
+        },
+        {
+          "en": "Terrified, the other women were taken to a house, where they were repeatedly raped.",
+          "zh": "其他妇女被带到一所房子里，在那里她们被反复强奸，吓得魂飞魄散。"
+        },
+        {
+          "en": "“They stripped us of our clothes and gave us only a loincloth to wear to prevent us from escaping,” said Adele*.",
+          "zh": "“他们扒光了我们的衣服，只给我们一条兜裆布穿，以防我们逃跑。”Adele*说。"
+        },
+        {
+          "en": "“It’s the hardest thing a woman can experience.” Continue reading..",
+          "zh": "“这是女人能经历的最艰难的事情。”继续阅读……"
+        }
+      ]
+    },
+    {
+      "id": "e1940ecfbd16be87",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+      "publishedAt": "2026-12-14T22:54:23.000Z",
+      "sentences": [
+        {
+          "en": "Morocco appoints first ambassador to Israel to deepen ties.",
+          "zh": "摩洛哥任命首任驻以色列大使，以深化两国关系。"
+        },
+        {
+          "en": "Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government.",
+          "zh": "齐内卜·本塔希拉的新职务标志着两国关系进一步密切。就在以色列新政府宣誓就职的几天后，摩洛哥国王穆罕默德六世于周一任命齐内卜·本塔希拉为该国首任驻以色列大使，王宫表示，这标志着两国关系进一步密切。"
+        },
+        {
+          "en": "“This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said the Israeli prime minister, ⁠Gadi Eisenkot, who took office on Thursday and is himself the ​son of Moroccan Jewish ‌immigrants.",
+          "zh": "“这对以色列所有公民来说都是一件令人兴奋的大事，特别是那些祖籍摩洛哥的公民。”以色列总理加迪·艾森科特（Gadi Eisenkot）表示。他本人是摩洛哥犹太移民的儿子，于周四就职。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "2953881e0e5cefdb",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "publishedAt": "2026-12-14T20:12:46.000Z",
+      "sentences": [
+        {
+          "en": "Revered Indigenous leader Raoni Metuktire dies in Brazil.",
+          "zh": "备受尊崇的土著领袖劳尼·梅图克蒂雷（Raoni Metuktire）在巴西去世。"
+        },
+        {
+          "en": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died.",
+          "zh": "这位年长者据估计已89岁或94岁，他曾为阻止环境破坏和保护原住民土地而奋斗。巴西最受尊崇的原住民领袖劳尼·梅图克蒂雷（Raoni Metuktire）因其为阻止环境破坏和保护原住民土地所作的努力而享誉国际，如今已去世。"
+        },
+        {
+          "en": "With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó.",
+          "zh": "Metuktire是Mebêngôkre原住民的一员，以其标志性的唇盘和鲜黄色羽毛头饰而闻名，外界称之为卡亚波人。"
+        },
+        {
+          "en": "Continue reading..",
+          "zh": "继续阅读"
+        }
+      ]
+    },
+    {
+      "id": "44f76aa0187c8dc9",
+      "sourceId": "cloudflare-blog",
+      "category": "cloud",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "publishedAt": "2026-12-14T17:16:25.000Z",
+      "sentences": [
+        {
+          "en": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements.",
+          "zh": null
+        },
+        {
+          "en": "Both the Internet and the practice of cybersecurity are undergoing a massive shift.",
+          "zh": null
+        },
+        {
+          "en": "AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities.",
+          "zh": null
+        },
+        {
+          "en": "The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible.",
+          "zh": null
+        },
+        {
+          "en": "Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.",
+          "zh": null
+        },
+        {
+          "en": "Our legal terms should reflect this new era and the way our customers increasingly use our services.",
+          "zh": null
+        },
+        {
+          "en": "So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time.",
+          "zh": null
+        },
+        {
+          "en": "For customers on our standard terms, the updates will take effect on January 15, 2027.",
+          "zh": null
+        },
+        {
+          "en": "At Cloudflare, our mission to help build a better Internet is rooted in our commitment to transparency.",
+          "zh": null
+        },
+        {
+          "en": "That’s why a key focus of our updates was simplifying our agreements and Privacy Policy to make them easier to understand.",
+          "zh": null
+        },
+        {
+          "en": "We’ve also made changes to address common questions from our customers related to billing, beta offerings, and the role of AI in providing our services, among others.",
+          "zh": null
+        },
+        {
+          "en": "What hasn’t changed are our fundamental privacy commitments.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "4dd9c8cf96f45883",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "How the UK searched for love IRL in 2026",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "How the UK searched for love IRL in 2026.",
+          "zh": null
+        },
+        {
+          "en": "2026 UK Google Trends data shows Brits moving beyond dating apps to meet IRL through run clubs, creative classes and singles trips.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "f8f889064aa8048c",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "The biggest upgrade to Gemini Live yet.",
+          "zh": null
+        },
+        {
+          "en": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "5326e922b692b09c",
+      "sourceId": "google-blog",
+      "category": "ai",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Meet the new Gemini agent, built to stay steps ahead.",
+          "zh": null
+        },
+        {
+          "en": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "d6d2449f9fc06508",
+      "sourceId": "aws-news",
+      "category": "cloud",
+      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "publishedAt": "2026-12-14T16:30:02.000Z",
+      "sentences": [
+        {
+          "en": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent.",
+          "zh": "适用于 FinOps 的 AWS Ops Agent（预览）：在 AWS Organizations 中分析整个组织的成本，并向 AWS Ops Agent 提出有关成本的问题。"
+        },
+        {
+          "en": "Today, AWS Ops Agent for FinOps is now available as AWS Ops Agent for FinOps , part of the AWS Ops Agent family.",
+          "zh": "如今，面向 FinOps 的 AWS Ops Agent 已作为 AWS Ops Agent 系列的一部分，以面向 FinOps 的 AWS Ops Agent 的形式提供。"
+        },
+        {
+          "en": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions, recommends cost optimizations, and runs recurring cost reports for FinOps and finance teams.",
+          "zh": "面向 FinOps 的 AWS Ops Agent（预览版）可调查成本异常、回答成本问题、提供成本优化建议，并为 FinOps 和财务团队生成定期成本报告。"
+        },
+        {
+          "en": "Since the preview launch in June, users have created more than 15,000 agent spaces and run hundreds of thousands of automated tasks to help their teams scale.",
+          "zh": "自6月份预览版推出以来，用户已创建了超过1.5万个代理空间，并运行了数十万个自动化任务，以帮助他们的团队实现规模化。"
+        },
+        {
+          "en": "With this update, you can set up one agent for your whole organization in AWS Organizations, ask questions in natural language about your resource-level cost and usage data in AWS Billing and Cost Management Data Hub, and connect the agent to AWS Ops Agent so engineers can check costs without switching tools.",
+          "zh": "通过此更新，您可以在 AWS Organizations 中为整个组织设置一个代理，在 AWS Billing and Cost Management Data Hub 中使用自然语言询问有关资源级成本和使用情况数据的问题，并将代理连接到 AWS Ops Agent，以便工程师无需切换工具即可查看成本。"
+        },
+        {
+          "en": "If you already use the preview, only the name and branding change.",
+          "zh": "如果您已经使用预览版，则只会更改名称和品牌。"
+        },
+        {
+          "en": "Your agent spaces, automations, context, and memory stay the same.",
+          "zh": "您的代理空间、自动化、上下文和记忆保持不变。"
+        },
+        {
+          "en": "What’s new This release adds four capabilities.",
+          "zh": "最新动态此版本新增了四项功能。"
+        },
+        {
+          "en": "Organization-wide coverage.",
+          "zh": "覆盖整个组织。"
+        },
+        {
+          "en": "You can now set up one agent that analyzes costs across all accounts in your AWS Organizations organization, from your management account or from a delegated administrator account.",
+          "zh": "您现在可以从管理账户或委派管理员账户设置一个代理，用于分析 AWS Organizations 组织中所有账户的成本。"
+        },
+        {
+          "en": "The agent gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations.",
+          "zh": "代理可以只读方式访问您所有成员账户的成本和使用情况数据，以及 Amazon CloudWatch 指标和 AWS CloudTrail 活动，以便进行调查。"
+        },
+        {
+          "en": "AWS recommends running the agent from a delegated administrator account, so day-to-day FinOps work stays out of your management account.",
+          "zh": "AWS 建议从委派管理员账户运行代理，这样日常的 FinOps 工作就不会影响您的管理账户。"
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
