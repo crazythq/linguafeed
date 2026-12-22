@@ -1,0 +1,739 @@
+{
+  "date": "2026-12-21",
+  "collectedAt": "2026-12-22T05:41:57.527Z",
+  "items": [
+    {
+      "id": "431c96b37230d485",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T15:23:05.000Z",
+      "sentences": [
+        {
+          "en": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge.",
+          "zh": null
+        },
+        {
+          "en": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "beaf8d95c4131e00",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+      "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+      "publishedAt": "2026-12-21T15:07:24.000Z",
+      "sentences": [
+        {
+          "en": "EU and UK agree to suspend tariffs on each other’s EV exports.",
+          "zh": null
+        },
+        {
+          "en": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets.",
+          "zh": null
+        },
+        {
+          "en": "A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "0f6a87a757ef54f4",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+      "publishedAt": "2026-12-21T14:02:39.000Z",
+      "sentences": [
+        {
+          "en": "U.S. Soccer names Roberto Martínez as head coach of the men's national team.",
+          "zh": null
+        },
+        {
+          "en": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team.",
+          "zh": null
+        },
+        {
+          "en": "He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Mark Blinch)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "e1ac2f73eb91cd74",
+      "sourceId": "cloudflare-blog",
+      "category": "security",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Introducing global rate limiting.",
+          "zh": null
+        },
+        {
+          "en": "Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.",
+          "zh": null
+        },
+        {
+          "en": "Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps.",
+          "zh": null
+        },
+        {
+          "en": "The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency.",
+          "zh": null
+        },
+        {
+          "en": "This capacity also allows us to absorb huge DDoS attacks without customers noticing.",
+          "zh": null
+        },
+        {
+          "en": "DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level.",
+          "zh": null
+        },
+        {
+          "en": "While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center.",
+          "zh": null
+        },
+        {
+          "en": "When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center.",
+          "zh": null
+        },
+        {
+          "en": "However, when the rate limit is applied to other characteristics, such as API keys or session IDs, the lack of a global rate estimate is a problem.",
+          "zh": null
+        },
+        {
+          "en": "For example, an API key can be used globally, leaving customers to guess the appropriate request rate to enforce for each data center to protect their origins.",
+          "zh": null
+        },
+        {
+          "en": "This is often a trial-and-error process, making it difficult to set a limit that is tightly coupled to the actual origin capacity.",
+          "zh": null
+        },
+        {
+          "en": "Today, we&#x27;re introducing global rate limiting.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "ea166f07c1d3f904",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "publishedAt": "2026-12-21T13:49:18.000Z",
+      "sentences": [
+        {
+          "en": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike.",
+          "zh": null
+        },
+        {
+          "en": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge.",
+          "zh": null
+        },
+        {
+          "en": "Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section.",
+          "zh": null
+        },
+        {
+          "en": "The full scale of the damage was not immediately clear.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "8ad5f5688b48b59e",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:26:08.000Z",
+      "sentences": [
+        {
+          "en": "Four Seasons singer Frankie Valli dies aged 92.",
+          "zh": null
+        },
+        {
+          "en": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "339251766dec0dc5",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:08:30.000Z",
+      "sentences": [
+        {
+          "en": "European investigators to help Serbia establish cause of deadly explosion.",
+          "zh": null
+        },
+        {
+          "en": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "3dab71cd59219e47",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T13:01:36.000Z",
+      "sentences": [
+        {
+          "en": "Aliens and Terminator actor Lance Henriksen dies at 86.",
+          "zh": null
+        },
+        {
+          "en": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "902a14027f43702a",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+      "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+      "publishedAt": "2026-12-21T12:49:50.000Z",
+      "sentences": [
+        {
+          "en": "EU sends experts to Serbia to help investigate explosives factory blasts.",
+          "zh": null
+        },
+        {
+          "en": "Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16 EU investigators are due to arrive in Serbia to assist the investigation into last week’s deadly explosions at a TNT plant , as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts.",
+          "zh": null
+        },
+        {
+          "en": "Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "4431356d55b4d904",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T12:47:35.000Z",
+      "sentences": [
+        {
+          "en": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town.",
+          "zh": null
+        },
+        {
+          "en": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "d619b2ce32909553",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T12:15:31.000Z",
+      "sentences": [
+        {
+          "en": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027.",
+          "zh": null
+        },
+        {
+          "en": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "54504106b77b7494",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+      "publishedAt": "2026-12-21T12:10:21.000Z",
+      "sentences": [
+        {
+          "en": "GOP-led Congress tackles its last priorities.",
+          "zh": null
+        },
+        {
+          "en": "And, Israel's protests turn violent.",
+          "zh": null
+        },
+        {
+          "en": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress.",
+          "zh": null
+        },
+        {
+          "en": "And, some protests against Israel's new government turned violent.",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Andrew Harnik)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "1ee751f657a0c8c4",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "publishedAt": "2026-12-21T12:00:25.000Z",
+      "sentences": [
+        {
+          "en": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions.",
+          "zh": null
+        },
+        {
+          "en": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China.",
+          "zh": null
+        },
+        {
+          "en": "Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Evan Vucci)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "64d7d5a0ae635160",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "More than a game: How basketball is helping young people find hope, belonging and a future.",
+          "zh": null
+        },
+        {
+          "en": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges.",
+          "zh": null
+        },
+        {
+          "en": "On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "73906b938b0db2ef",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council LIVE: Drones, displacement and a widening war in Sudan.",
+          "zh": null
+        },
+        {
+          "en": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising.",
+          "zh": null
+        },
+        {
+          "en": "The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country.",
+          "zh": null
+        },
+        {
+          "en": "Follow our live meeting coverage.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "1bcbfb9876590979",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "Famine projected in three areas of South Sudan by March",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Famine projected in three areas of South Sudan by March.",
+          "zh": null
+        },
+        {
+          "en": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "55acd0a65e10124a",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon.",
+          "zh": null
+        },
+        {
+          "en": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "0515d6e253ef346d",
+      "sourceId": "un-news",
+      "category": "security",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General.",
+          "zh": null
+        },
+        {
+          "en": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "d8ec5c5be32024b0",
+      "sourceId": "un-news",
+      "category": "world",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "sentences": [
+        {
+          "en": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China.",
+          "zh": null
+        },
+        {
+          "en": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "eb324973ee1de258",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+      "publishedAt": "2026-12-21T10:00:31.000Z",
+      "sentences": [
+        {
+          "en": "Escalating US threats against Cuba raise fears of surprise attack.",
+          "zh": null
+        },
+        {
+          "en": "Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro.",
+          "zh": null
+        },
+        {
+          "en": "The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for what critics fear could be a key defensive mission in case of an operation to topple the island’s communist government.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "e44f05706bc6a560",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Struggling Americans turn to 'buy now, pay later' loans for groceries.",
+          "zh": null
+        },
+        {
+          "en": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Nicky Quamina-Woo/NPR)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "9b47cd9bc6dc3fc9",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Social media loves facial estrogen cream.",
+          "zh": null
+        },
+        {
+          "en": "Dermatologists are more cautious.",
+          "zh": null
+        },
+        {
+          "en": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body.",
+          "zh": null
+        },
+        {
+          "en": "Doctors caution that strong evidence for safety and efficacy is lacking.",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Hanna Barczyk for NPR)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "84b6d562d9421ff1",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "'Monumental' midterm leaves lessons, questions heading into presidential election.",
+          "zh": null
+        },
+        {
+          "en": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Mark Makela)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "1c1da34a31270647",
+      "sourceId": "npr-news",
+      "category": "world",
+      "title": "Doomsday prepping is having a mainstream moment. Here's why",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+      "publishedAt": "2026-12-21T10:00:00.000Z",
+      "sentences": [
+        {
+          "en": "Doomsday prepping is having a mainstream moment.",
+          "zh": null
+        },
+        {
+          "en": "Here's why.",
+          "zh": null
+        },
+        {
+          "en": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind.",
+          "zh": null
+        },
+        {
+          "en": "But modern anxieties over AI and global disruption have brought new faces to the movement.",
+          "zh": null
+        },
+        {
+          "en": "(Image credit: Narayan Mahon for NPR)",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "c6dcc552771270a9",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T09:41:29.000Z",
+      "sentences": [
+        {
+          "en": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic.",
+          "zh": null
+        },
+        {
+          "en": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "1f8de3bbd3b6fe2e",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Storm Diane batters Spain with 20-metre waves",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "publishedAt": "2026-12-21T09:28:17.000Z",
+      "sentences": [
+        {
+          "en": "Storm Diane batters Spain with 20-metre waves.",
+          "zh": null
+        },
+        {
+          "en": "Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and large parts of US brace for freezing conditions Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves.",
+          "zh": null
+        },
+        {
+          "en": "On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy.",
+          "zh": null
+        },
+        {
+          "en": "Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening.",
+          "zh": null
+        },
+        {
+          "en": "Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also in the red until Sunday afternoon.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "a74765b3d6a21d25",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "China confirms first Mers virus cases since 2015, including one death",
+      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "publishedAt": "2026-12-21T05:58:56.000Z",
+      "sentences": [
+        {
+          "en": "China confirms first Mers virus cases since 2015, including one death.",
+          "zh": null
+        },
+        {
+          "en": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said.",
+          "zh": null
+        },
+        {
+          "en": "The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "fd8075ce181970da",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "publishedAt": "2026-12-21T00:19:42.000Z",
+      "sentences": [
+        {
+          "en": "US Senate passes export-control bill amid Nvidia concerns.",
+          "zh": null
+        },
+        {
+          "en": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.",
+          "zh": null
+        },
+        {
+          "en": "The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "0607d222a3241f77",
+      "sourceId": "bbc-world",
+      "category": "world",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T00:12:22.000Z",
+      "sentences": [
+        {
+          "en": "Drug-carrying drones leave India's Punjab gripped by fear and addiction.",
+          "zh": null
+        },
+        {
+          "en": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "zh": null
+        }
+      ]
+    },
+    {
+      "id": "91e565871f884975",
+      "sourceId": "guardian-world",
+      "category": "world",
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "publishedAt": "2026-12-20T23:07:02.000Z",
+      "sentences": [
+        {
+          "en": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique.",
+          "zh": null
+        },
+        {
+          "en": "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America.",
+          "zh": null
+        },
+        {
+          "en": "Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”.",
+          "zh": null
+        },
+        {
+          "en": "In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”.",
+          "zh": null
+        },
+        {
+          "en": "Continue reading..",
+          "zh": null
+        }
+      ]
+    }
+  ],
+  "failures": []
+}
